@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vyavastha ERP — Official Brand Kit (Dark & Light Themes)</title>
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    :root {
+      --bg: #0B0E17;
+      --card-bg: rgba(255, 255, 255, 0.04);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text: #F8FAFC;
+      --text-muted: #94A3B8;
+      --accent-indigo: #6366F1;
+      --accent-cyan: #38BDF8;
+      --accent-coral: #F43F5E;
+      --accent-mint: #34D399;
+      --accent-amber: #FBBF24;
+      --box-dark: radial-gradient(circle at 50% 50%, #151A29 0%, #080A10 100%);
+      --box-light: radial-gradient(circle at 50% 50%, #FFFFFF 0%, #E2E8F0 100%);
+    }
+
+    [data-theme="light"] {
+      --bg: #F4F6F9;
+      --card-bg: #FFFFFF;
+      --card-border: rgba(0, 0, 0, 0.08);
+      --text: #0F172A;
+      --text-muted: #64748B;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 40px 24px;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 36px;
+    }
+
+    .theme-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .theme-switch:hover {
+      border-color: var(--accent-indigo);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      color: #818CF8;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+
+    p.subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 32px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.15);
+      transition: border-color 0.2s ease;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .preview-box {
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      position: relative;
+      overflow: hidden;
+      min-height: 280px;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+    }
+
+    .preview-dark {
+      background: var(--box-dark);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .preview-light {
+      background: var(--box-light);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      color: #0F172A;
+    }
+
+    .app-icon-img {
+      width: 190px;
+      height: 190px;
+      border-radius: 22.5%;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.5), 0 0 30px rgba(99, 102, 241, 0.2);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+    }
+
+    .app-icon-img:hover {
+      transform: scale(1.05);
+    }
+
+    .app-icon-img:active {
+      transform: scale(0.96);
+    }
+
+    /* Ladder of Sizes */
+    .size-ladder {
+      display: flex;
+      align-items: flex-end;
+      gap: 24px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .size-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .size-item span {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .size-img {
+      border-radius: 22.5%;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .color-swatch {
+      padding: 16px;
+      border-radius: 16px;
+      background: rgba(125, 125, 125, 0.04);
+      border: 1px solid var(--card-border);
+    }
+
+    .swatch-box {
+      height: 48px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+    }
+
+    .swatch-name {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .swatch-hex {
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--text-muted);
+    }
+
+    /* Table */
+    .table-container {
+      overflow-x: auto;
+      margin-top: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 13px;
+    }
+
+    th {
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--card-border);
+      padding: 12px 16px;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 0.05em;
+    }
+
+    td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .badge-pass {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(52, 211, 153, 0.15);
+      color: #10B981;
+      font-weight: 700;
+      font-size: 11px;
+    }
+
+    .file-link {
+      color: #6366F1;
+      text-decoration: none;
+      font-weight: 600;
+      font-family: ui-monospace, monospace;
+    }
+
+    .file-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <div class="badge">Vyavastha ERP Brand Kit</div>
+      <button class="theme-switch" onclick="toggleTheme()">
+        <span id="theme-icon">☀️</span> <span id="theme-label">Switch to Light Theme</span>
+      </button>
+    </div>
+
+    <header>
+      <h1>Multi-Color Brand Kit & Identity Suite</h1>
+      <p class="subtitle">
+        Comprehensive brand kit containing 3D master app icons, scalable vectors, social cards, and monochrome print fallbacks for both Dark and Light environments.
+      </p>
+    </header>
+
+    <!-- SECTION 1: SIDE-BY-SIDE APP ICONS -->
+    <div class="grid-2">
+      <!-- Dark App Icon -->
+      <div class="card">
+        <div class="card-title">
+          <span>Dark Theme App Icon (1024x1024)</span>
+          <span class="badge-pass">Obsidian Glass</span>
+        </div>
+        <div class="card-desc">Apple continuous-curvature squircle with iridescent perimeter illumination and dark matte obsidian glass.</div>
+        <div class="preview-box preview-dark">
+          <img src="/brand-kit/dark/icon-dark-1024.png" alt="Vyavastha Dark App Icon" class="app-icon-img" />
+        </div>
+      </div>
+
+      <!-- Light App Icon -->
+      <div class="card">
+        <div class="card-title">
+          <span>Light Theme App Icon (1024x1024)</span>
+          <span class="badge-pass">Porcelain Platinum</span>
+        </div>
+        <div class="card-desc">Apple continuous-curvature squircle with frosted porcelain white tile, brushed platinum rim, and radiant multi-color V.</div>
+        <div class="preview-box preview-light">
+          <img src="/brand-kit/light/icon-light-1024.png" alt="Vyavastha Light App Icon" class="app-icon-img" />
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: HORIZONTAL BRAND LOGOS (DARK & LIGHT) -->
+    <div class="grid-2">
+      <!-- Dark Horizontal Logo -->
+      <div class="card">
+        <div class="card-title">
+          <span>Dark Theme Horizontal Lockup</span>
+          <span class="badge-pass">Vector SVG</span>
+        </div>
+        <div class="card-desc">Optimized for dark application topbars, navigation drawers, and dark auth screens.</div>
+        <div class="preview-box preview-dark" style="min-height: 180px;">
+          <img src="/brand-kit/dark/logo-dark.svg" alt="Dark Horizontal Logo" style="max-width: 440px; width: 100%; height: auto;" />
+        </div>
+      </div>
+
+      <!-- Light Horizontal Logo -->
+      <div class="card">
+        <div class="card-title">
+          <span>Light Theme Horizontal Lockup</span>
+          <span class="badge-pass">Vector SVG</span>
+        </div>
+        <div class="card-desc">Optimized for light headers, marketing landing pages, and web documentation.</div>
+        <div class="preview-box preview-light" style="min-height: 180px;">
+          <img src="/brand-kit/light/logo-light.svg" alt="Light Horizontal Logo" style="max-width: 440px; width: 100%; height: auto;" />
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: MONOCHROME & PRINT COLLATERAL -->
+    <div class="card" style="margin-bottom: 32px;">
+      <div class="card-title">
+        <span>Monochrome Print Fallbacks (GST Invoices & Thermal Printers)</span>
+        <span class="badge-pass">Court Condition Satisfied</span>
+      </div>
+      <div class="card-desc">High-contrast 1-bit vector silhouette designed specifically for physical ReportLab PDF invoice printing, thermal receipt slips, and monochrome faxes.</div>
+      <div class="grid-2" style="margin-bottom: 0;">
+        <div class="preview-box preview-light" style="min-height: 160px;">
+          <img src="/brand-kit/monochrome/logo-mono-black.svg" alt="Monochrome Black Print Logo" style="max-width: 420px; width: 100%; height: auto;" />
+        </div>
+        <div class="preview-box preview-dark" style="min-height: 160px;">
+          <img src="/brand-kit/monochrome/logo-mono-white.svg" alt="Monochrome White Inverted Logo" style="max-width: 420px; width: 100%; height: auto;" />
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: SCALABILITY VERIFICATION -->
+    <div class="card" style="margin-bottom: 32px;">
+      <div class="card-title">
+        <span>Resolution Ladder (Both Themes)</span>
+        <span class="badge-pass">16px &rarr; 512px</span>
+      </div>
+      <div class="card-desc">Multi-scale rendering verification ensuring optical recognition across browser favicons, desktop shortcuts, and mobile docks.</div>
+      <div class="size-ladder">
+        <div class="size-item">
+          <img src="/brand-kit/dark/icon-dark-16.png" class="size-img" width="16" height="16" />
+          <span>16px (Dark)</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/light/icon-light-16.png" class="size-img" width="16" height="16" />
+          <span>16px (Light)</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/dark/icon-dark-32.png" class="size-img" width="32" height="32" />
+          <span>32px (Favicon)</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/light/icon-light-32.png" class="size-img" width="32" height="32" />
+          <span>32px (Favicon)</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/dark/icon-dark-64.png" class="size-img" width="64" height="64" />
+          <span>64px</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/light/icon-light-64.png" class="size-img" width="64" height="64" />
+          <span>64px</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/dark/icon-dark-192.png" class="size-img" width="96" height="96" />
+          <span>192px (Mobile)</span>
+        </div>
+        <div class="size-item">
+          <img src="/brand-kit/light/icon-light-192.png" class="size-img" width="96" height="96" />
+          <span>192px (Mobile)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 5: COMPLETE FILE INVENTORY TABLE -->
+    <div class="card">
+      <div class="card-title">
+        <span>Brand Kit Asset Directory Index</span>
+        <span class="badge-pass">Production Ready</span>
+      </div>
+      <div class="card-desc">Direct file links for development and design integration.</div>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Theme / Category</th>
+              <th>Asset Name</th>
+              <th>Format</th>
+              <th>Dimensions</th>
+              <th>Public Web Path</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dark Theme</strong></td>
+              <td>Master 3D App Icon</td>
+              <td>RGBA PNG</td>
+              <td>1024 &times; 1024</td>
+              <td><a href="/brand-kit/dark/icon-dark-1024.png" class="file-link">/brand-kit/dark/icon-dark-1024.png</a></td>
+            </tr>
+            <tr>
+              <td><strong>Dark Theme</strong></td>
+              <td>Horizontal Brand Logo</td>
+              <td>Scalable Vector</td>
+              <td>Vector SVG</td>
+              <td><a href="/brand-kit/dark/logo-dark.svg" class="file-link">/brand-kit/dark/logo-dark.svg</a></td>
+            </tr>
+            <tr>
+              <td><strong>Dark Theme</strong></td>
+              <td>High-Res Horizontal Logo</td>
+              <td>RGBA PNG</td>
+              <td>2400 &times; 560</td>
+              <td><a href="/brand-kit/dark/logo-dark.png" class="file-link">/brand-kit/dark/logo-dark.png</a></td>
+            </tr>
+            <tr>
+              <td><strong>Dark Theme</strong></td>
+              <td>Social & GitHub Banner</td>
+              <td>RGBA PNG</td>
+              <td>1200 &times; 630</td>
+              <td><a href="/brand-kit/dark/banner-dark.png" class="file-link">/brand-kit/dark/banner-dark.png</a></td>
+            </tr>
+            <tr>
+              <td><strong>Light Theme</strong></td>
+              <td>Master Porcelain App Icon</td>
+              <td>RGBA PNG</td>
+              <td>1024 &times; 1024</td>
+              <td><a href="/brand-kit/light/icon-light-1024.png" class="file-link">/brand-kit/light/icon-light-1024.png</a></td>
+            </tr>
+            <tr>
+              <td><strong>Light Theme</strong></td>
+              <td>Horizontal Brand Logo</td>
+              <td>Scalable Vector</td>
+              <td>Vector SVG</td>
+              <td><a href="/brand-kit/light/logo-light.svg" class="file-link">/brand-kit/light/logo-light.svg</a></td>
+            </tr>
+            <tr>
+              <td><strong>Light Theme</strong></td>
+              <td>High-Res Horizontal Logo</td>
+              <td>RGBA PNG</td>
+              <td>2400 &times; 560</td>
+              <td><a href="/brand-kit/light/logo-light.png" class="file-link">/brand-kit/light/logo-light.png</a></td>
+            </tr>
+            <tr>
+              <td><strong>Light Theme</strong></td>
+              <td>Social & GitHub Banner</td>
+              <td>RGBA PNG</td>
+              <td>1200 &times; 630</td>
+              <td><a href="/brand-kit/light/banner-light.png" class="file-link">/brand-kit/light/banner-light.png</a></td>
+            </tr>
+            <tr>
+              <td><strong>Monochrome Print</strong></td>
+              <td>1-Bit GST Invoice Logo</td>
+              <td>Scalable Vector</td>
+              <td>Vector SVG</td>
+              <td><a href="/brand-kit/monochrome/logo-mono-black.svg" class="file-link">/brand-kit/monochrome/logo-mono-black.svg</a></td>
+            </tr>
+            <tr>
+              <td><strong>Monochrome Print</strong></td>
+              <td>Inverted White Logo</td>
+              <td>Scalable Vector</td>
+              <td>Vector SVG</td>
+              <td><a href="/brand-kit/monochrome/logo-mono-white.svg" class="file-link">/brand-kit/monochrome/logo-mono-white.svg</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Vyavastha ERP Brand Kit &bull; Conforming to Apple HIG, Nielsen UX Heuristics & /court acquittal.
+    </footer>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      document.getElementById('theme-icon').textContent = next === 'dark' ? '☀️' : '🌙';
+      document.getElementById('theme-label').textContent = next === 'dark' ? 'Switch to Light Theme' : 'Switch to Dark Theme';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vyavastha ERP — Enterprise Setup (Open-Source Inspired Architecture Deck)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            gold: {
+              DEFAULT: '#C8A97E',
+              400: '#D8BC93',
+              500: '#C8A97E',
+              600: '#B8976C',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #07090E; color: #F8FAFC; }
+    .card-surface {
+      background: #0E131F;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .input-field {
+      background-color: #070A12;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      color: #FFFFFF;
+      transition: all 0.15s ease-in-out;
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: #C8A97E;
+      box-shadow: 0 0 0 2px rgba(200, 169, 126, 0.25);
+    }
+    .topology-node {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: all 0.2s ease;
+    }
+    .topology-node:hover {
+      border-color: rgba(200, 169, 126, 0.3);
+      background: rgba(200, 169, 126, 0.04);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans select-none antialiased">
+
+  <!-- TOP APP BAR -->
+  <header class="h-14 shrink-0 px-6 border-b border-white/[0.06] bg-[#090D17] flex items-center justify-between sticky top-0 z-30">
+    <div class="flex items-center space-x-3.5">
+      <button class="text-neutral-400 hover:text-white transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+
+      <!-- Winged V Brandmark -->
+      <div class="flex items-center space-x-2.5">
+        <svg class="w-7 h-7 text-gold-500" viewBox="0 0 36 36" fill="currentColor">
+          <path d="M18 4L4 10V18C4 25.5 10 32 18 34C26 32 32 25.5 32 18V10L18 4ZM18 8L27 12V17.5C27 22.8 23.2 27.8 18 29.8C12.8 27.8 9 22.8 9 17.5V12L18 8ZM18 13L13 22H16L18 17L20 22H23L18 13Z" />
+        </svg>
+        <span class="text-base font-bold tracking-tight text-white">Vyavastha ERP</span>
+      </div>
+    </div>
+
+    <!-- Stepper In Header (Compact Breadcrumb) -->
+    <div class="hidden md:flex items-center space-x-2 text-xs font-mono">
+      <span class="text-gold-500 font-bold" id="headerStepLabel">Step 1: Organization</span>
+      <span class="text-neutral-600">/</span>
+      <span class="text-neutral-400">Phase 1 of 5</span>
+    </div>
+
+    <!-- Right Profile Controls -->
+    <div class="flex items-center space-x-3">
+      <button onclick="quickDemoFill()" class="px-2.5 py-1 rounded-lg border border-gold-500/30 bg-gold-500/10 text-gold-400 hover:bg-gold-500/20 text-xs font-mono transition-all">
+        ⚡ Demo Fill
+      </button>
+      <div class="w-7 h-7 rounded-full bg-gold-500/20 border border-gold-500/40 flex items-center justify-center text-gold-400 text-xs font-bold">
+        A
+      </div>
+    </div>
+  </header>
+
+  <!-- STEPPER PROGRESS BAR -->
+  <div class="w-full max-w-7xl mx-auto px-6 pt-5 pb-3">
+    <div class="flex items-center justify-between relative" id="stepper">
+      <!-- Step 1 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(1)">
+        <div class="w-7 h-7 rounded-full border-2 border-gold-500 text-gold-500 flex items-center justify-center text-xs font-bold bg-[#07090E]" id="stepIcon-1">1</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-gold-500 font-semibold leading-tight">Step 1</div>
+          <div class="text-xs font-bold text-white leading-tight">Organization</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 2 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(2)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-2">2</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 2</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">Fiscal Calendar</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 3 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(3)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-3">3</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 3</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">Series Rules</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 4 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(4)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-4">4</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 4</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">COA Hierarchy</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 5 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(5)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-5">5</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 5</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">Confirmation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN WORKSPACE: BALANCED 7/5 ARCHITECTURE (FORM + SYSTEM TOPOLOGY DECK) -->
+  <main class="flex-1 py-4 px-4 sm:px-6 flex justify-center">
+    <div class="w-full max-w-7xl grid grid-cols-12 gap-8 items-start">
+      
+      <!-- LEFT COLUMN: THE USER'S BELOVED FORM (Col-span-7) -->
+      <div class="col-span-12 lg:col-span-7 card-surface rounded-2xl p-7 sm:p-9 shadow-2xl shadow-black/90">
+        <form id="setupForm" onsubmit="event.preventDefault(); handleNext();" class="space-y-4">
+          
+          <!-- STEP 1: ORGANIZATION -->
+          <div id="pane-1" class="step-pane space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Legal Entity Name</label>
+              <input type="text" id="legal_name" oninput="syncLiveDeck()" value="Veda Enterprise Solutions Private Limited" class="w-full input-field rounded-xl px-4 py-2.5 text-sm" placeholder="Legal Entity Name">
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Trade Name</label>
+              <input type="text" id="trade_name" oninput="syncLiveDeck()" value="Veda Tech" class="w-full input-field rounded-xl px-4 py-2.5 text-sm" placeholder="Trade / Brand Name">
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">GST Scheme</label>
+              <select id="gst_scheme" onchange="syncLiveDeck()" class="w-full input-field rounded-xl px-4 py-2.5 text-sm cursor-pointer">
+                <option value="REGULAR" selected>Regular (Input Tax Credit Eligible)</option>
+                <option value="COMPOSITION">Composition (Flat Rate Turnover)</option>
+                <option value="UNREGISTERED">Unregistered Business</option>
+                <option value="SEZ">Special Economic Zone (SEZ Zero-Rated)</option>
+              </select>
+            </div>
+
+            <!-- GSTIN with Verified Green Badge Inside -->
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">GSTIN (15 Digits)</label>
+              <div class="relative">
+                <input type="text" id="gstin" maxlength="15" value="27AAACV1234F1Z5" oninput="handleGstinChange(this.value)" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono uppercase">
+                <div id="verifiedBadge" class="absolute right-2.5 top-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs px-2.5 py-0.5 rounded-lg flex items-center space-x-1.5 font-medium">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  <span>Verified Regular Taxpayer</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Derived PAN Readonly Field -->
+            <div>
+              <input type="text" id="derived_pan" readonly value="Derived PAN: 27AAACV1234F" class="w-full bg-[#05070D] border border-white/5 rounded-xl px-4 py-2.5 text-xs font-mono text-neutral-400 cursor-not-allowed">
+            </div>
+
+            <!-- Registered Address -->
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Registered Address</label>
+              <input type="text" id="address" oninput="syncLiveDeck()" value="Plot 45, BKC, Bandra East, Mumbai, Maharashtra, India" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+
+            <!-- State and PIN Code Row -->
+            <div class="grid grid-cols-3 gap-3">
+              <div class="col-span-2">
+                <select id="state" onchange="syncLiveDeck()" class="w-full input-field rounded-xl px-4 py-2.5 text-sm cursor-pointer">
+                  <option value="MAHARASHTRA" selected>Maharashtra (State Code 27)</option>
+                  <option value="KARNATAKA">Karnataka (State Code 29)</option>
+                  <option value="DELHI">Delhi (State Code 07)</option>
+                  <option value="TAMIL NADU">Tamil Nadu (State Code 33)</option>
+                  <option value="GUJARAT">Gujarat (State Code 24)</option>
+                </select>
+              </div>
+              <div>
+                <input type="text" id="pincode" maxlength="6" value="400001" placeholder="PIN 400001" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono">
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: FISCAL CALENDAR -->
+          <div id="pane-2" class="step-pane hidden space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Financial Year Start</label>
+              <input type="date" value="2026-04-01" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Books Opening Date</label>
+              <input type="date" value="2026-04-01" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Functional Currency</label>
+              <div class="input-field rounded-xl px-4 py-2.5 text-sm text-neutral-300 flex items-center justify-between">
+                <span>INR — Indian Rupee (₹)</span>
+                <span class="text-xs font-mono text-gold-500">2 Decimals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: SERIES RULES -->
+          <div id="pane-3" class="step-pane hidden space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Sales Tax Invoice Format (GST Rule 46)</label>
+              <input type="text" id="inv_format" oninput="syncLiveDeck()" value="INV/{YY}/{SEQ:4}" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono">
+              <span class="text-[11px] text-neutral-500 mt-1 block">Preview: INV/26/0001 (11/16 chars)</span>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Quotation Format</label>
+              <input type="text" id="qt_format" oninput="syncLiveDeck()" value="QT/{YY}/{SEQ:4}" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono">
+            </div>
+          </div>
+
+          <!-- STEP 4: COA HIERARCHY -->
+          <div id="pane-4" class="step-pane hidden space-y-4">
+            <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Select Baseline Chart of Accounts</label>
+            <div class="p-4 rounded-xl border border-gold-500/60 bg-gold-500/10 flex items-center justify-between">
+              <div>
+                <div class="text-sm font-bold text-white">Standard Indian Commercial</div>
+                <div class="text-xs text-neutral-400">48 Pre-mapped Indian Accounting Standard Ledgers</div>
+              </div>
+              <span class="text-xs font-mono text-gold-400 font-bold">ACTIVE</span>
+            </div>
+          </div>
+
+          <!-- STEP 5: CONFIRMATION -->
+          <div id="pane-5" class="step-pane hidden space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Authorized Signatory Name</label>
+              <input type="text" value="Aditya Kulkarni" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Official Designation</label>
+              <input type="text" value="Managing Director" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+          </div>
+
+          <!-- PRIMARY ACTION BUTTON (Warm Gold from Screenshot) -->
+          <div class="pt-3">
+            <button type="button" onclick="handleNext()" id="submitBtn" class="w-full bg-[#C8A97E] hover:bg-[#D4BC96] text-[#0A0D14] font-bold text-sm py-3.5 px-6 rounded-xl flex items-center justify-center space-x-2 transition-all shadow-lg shadow-[#C8A97E]/25 active:scale-[0.99]">
+              <span id="btnText">Continue to Fiscal Year</span>
+              <span>→</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- RIGHT COLUMN: THE AMAZING OPEN-SOURCE ARCHITECTURAL DECK (Col-span-5) -->
+      <!-- (NOT A FAKE INVOICE! A LIVE PROVISIONING RADAR & GSTIN DECODER IN THE STYLE OF SUPABASE / FRAPPE / LINEAR) -->
+      <div class="col-span-12 lg:col-span-5 card-surface rounded-2xl p-6 sm:p-7 shadow-2xl shadow-black/90 space-y-5 sticky top-20">
+        
+        <!-- Header -->
+        <div class="flex items-center justify-between pb-3 border-b border-white/[0.08]">
+          <div class="flex items-center space-x-2.5">
+            <div class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></div>
+            <span class="text-xs font-mono uppercase tracking-wider text-gold-400 font-bold">
+              System Topology & Engine Status
+            </span>
+          </div>
+          <span class="text-[10px] font-mono bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 px-2 py-0.5 rounded">
+            PostgreSQL 16 RLS
+          </span>
+        </div>
+
+        <!-- MODULE 1: CRYPTOGRAPHIC GSTIN DECODER (Live Real-Time Unpacking) -->
+        <div class="space-y-2">
+          <div class="text-[11px] font-semibold text-neutral-300 flex items-center justify-between">
+            <span>Statutory Identification Anatomy</span>
+            <span class="text-[10px] font-mono text-emerald-400" id="gstinChecksumStatus">Modulo-36 Valid</span>
+          </div>
+
+          <div class="grid grid-cols-5 gap-1.5 text-center font-mono text-xs">
+            <!-- Part 1: State -->
+            <div class="topology-node p-2 rounded-lg">
+              <div class="text-gold-400 font-bold text-sm" id="partState">27</div>
+              <div class="text-[9px] text-neutral-400 mt-0.5">State</div>
+              <div class="text-[8px] text-neutral-500 truncate" id="partStateName">MH</div>
+            </div>
+            <!-- Part 2: PAN -->
+            <div class="topology-node p-2 rounded-lg col-span-2">
+              <div class="text-white font-bold text-sm" id="partPan">AAACV1234F</div>
+              <div class="text-[9px] text-neutral-400 mt-0.5">Entity PAN</div>
+              <div class="text-[8px] text-emerald-400 truncate">MCA Co.</div>
+            </div>
+            <!-- Part 3: Entity -->
+            <div class="topology-node p-2 rounded-lg">
+              <div class="text-gold-400 font-bold text-sm" id="partEntity">1</div>
+              <div class="text-[9px] text-neutral-400 mt-0.5">Entity</div>
+              <div class="text-[8px] text-neutral-500 truncate">Seq 01</div>
+            </div>
+            <!-- Part 4: Checksum -->
+            <div class="topology-node p-2 rounded-lg">
+              <div class="text-emerald-400 font-bold text-sm" id="partCheck">Z5</div>
+              <div class="text-[9px] text-neutral-400 mt-0.5">Hash</div>
+              <div class="text-[8px] text-neutral-500 truncate">Sec 22</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODULE 2: LIVE PROVISIONING TOPOLOGY (What Lights Up as You Configure) -->
+        <div class="space-y-2 pt-2 border-t border-white/[0.06]">
+          <div class="text-[11px] font-semibold text-neutral-300 flex items-center justify-between">
+            <span>Tenant Architecture Pipeline</span>
+            <span class="text-[10px] font-mono text-neutral-400">Zero-Collision Isolation</span>
+          </div>
+
+          <div class="space-y-2 font-mono text-xs">
+            <!-- Node 1 -->
+            <div class="topology-node p-2.5 rounded-xl flex items-center justify-between">
+              <div class="flex items-center space-x-2.5">
+                <span class="text-sm">🗄️</span>
+                <div>
+                  <div class="text-xs font-semibold text-white">Multi-Tenant Schema</div>
+                  <div class="text-[10px] text-neutral-400" id="tenantSchemaName">tenant_veda_tech</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded border border-emerald-500/20">RLS Bound</span>
+            </div>
+
+            <!-- Node 2 -->
+            <div class="topology-node p-2.5 rounded-xl flex items-center justify-between">
+              <div class="flex items-center space-x-2.5">
+                <span class="text-sm">⚡</span>
+                <div>
+                  <div class="text-xs font-semibold text-white">Double-Entry Ledger</div>
+                  <div class="text-[10px] text-neutral-400">Ind AS Schedule III Baselines</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-gold-400 bg-gold-500/10 px-1.5 py-0.5 rounded border border-gold-500/20">48 Accounts</span>
+            </div>
+
+            <!-- Node 3 -->
+            <div class="topology-node p-2.5 rounded-xl flex items-center justify-between">
+              <div class="flex items-center space-x-2.5">
+                <span class="text-sm">📑</span>
+                <div>
+                  <div class="text-xs font-semibold text-white">GST Rule 46 E-Invoice</div>
+                  <div class="text-[10px] text-neutral-400" id="rule46Sample">INV/26/0001 (&le;16 chars)</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded border border-emerald-500/20">Compliant</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODULE 3: FILING CALENDAR & REGULATORY RADAR -->
+        <div class="space-y-2 pt-2 border-t border-white/[0.06]">
+          <div class="text-[11px] font-semibold text-neutral-300">Statutory Tax & Governance Radar</div>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <div class="topology-node p-2.5 rounded-xl">
+              <div class="text-[10px] font-mono text-neutral-400">GST Return Cadence</div>
+              <div class="text-xs font-bold text-white mt-0.5">GSTR-1 & GSTR-3B</div>
+              <div class="text-[10px] text-neutral-500 mt-0.5">Monthly Automated JSON</div>
+            </div>
+            <div class="topology-node p-2.5 rounded-xl">
+              <div class="text-[10px] font-mono text-neutral-400">MSME Credit Terms</div>
+              <div class="text-xs font-bold text-white mt-0.5">Section 43B(h)</div>
+              <div class="text-[10px] text-neutral-500 mt-0.5">45-Day Payment Gate</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Security Proof -->
+        <div class="pt-3 border-t border-white/[0.06] text-[10px] font-mono text-neutral-400 leading-relaxed">
+          ⚡ <strong>Single Atomic Transaction:</strong> Organization metadata, Chart of Accounts, and owner credentials are seeded in exactly one database write with zero orphan records.
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM TRUST FOOTER -->
+    <footer class="mt-8 flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-xs text-neutral-400">
+      <div class="flex items-center space-x-2">
+        <svg class="w-4 h-4 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        <span>Bank-Grade 256-bit Encryption</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <svg class="w-4 h-4 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <span>SOC-2 Certified</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <svg class="w-4 h-4 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+        <span>Reserve Bank Compliant</span>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    let step = 1;
+    const stepNames = [
+      'Organization',
+      'Fiscal Calendar',
+      'Series Rules',
+      'COA Hierarchy',
+      'Confirmation'
+    ];
+
+    function goToStep(num) {
+      if (num < 1 || num > 5) return;
+      document.querySelectorAll('.step-pane').forEach(el => el.classList.add('hidden'));
+      document.getElementById('pane-' + num).classList.remove('hidden');
+      step = num;
+
+      // Update stepper rings
+      for (let i = 1; i <= 5; i++) {
+        const icon = document.getElementById('stepIcon-' + i);
+        if (i === num) {
+          icon.className = 'w-7 h-7 rounded-full border-2 border-gold-500 text-gold-500 flex items-center justify-center text-xs font-bold bg-[#07090E]';
+        } else if (i < num) {
+          icon.className = 'w-7 h-7 rounded-full border border-emerald-400 text-emerald-400 flex items-center justify-center text-xs font-bold bg-[#07090E]';
+          icon.innerText = '✓';
+        } else {
+          icon.className = 'w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]';
+          icon.innerText = i;
+        }
+      }
+
+      document.getElementById('headerStepLabel').innerText = `Step ${num}: ${stepNames[num - 1]}`;
+      document.getElementById('btnText').innerText = num < 5 ? `Continue to ${stepNames[num]}` : 'Initialize Organization & Commit';
+    }
+
+    function handleNext() {
+      if (step < 5) goToStep(step + 1);
+      else alert('🎉 Organization successfully committed under PostgreSQL Row-Level Security!');
+    }
+
+    function handleGstinChange(val) {
+      val = val.toUpperCase().trim();
+      document.getElementById('gstin').value = val;
+      const badge = document.getElementById('verifiedBadge');
+      const panField = document.getElementById('derived_pan');
+
+      if (val.length === 15) {
+        badge.classList.remove('hidden');
+        panField.value = 'Derived PAN: ' + val.substring(2, 12);
+      } else {
+        badge.classList.add('hidden');
+      }
+      syncLiveDeck();
+    }
+
+    function syncLiveDeck() {
+      const gstin = document.getElementById('gstin').value || '27AAACV1234F1Z5';
+      const trade = document.getElementById('trade_name').value || 'Veda Tech';
+      
+      if (gstin.length >= 2) {
+        document.getElementById('partState').innerText = gstin.substring(0, 2);
+      }
+      if (gstin.length >= 12) {
+        document.getElementById('partPan').innerText = gstin.substring(2, 12);
+      }
+      if (gstin.length >= 13) {
+        document.getElementById('partEntity').innerText = gstin.substring(12, 13);
+      }
+      if (gstin.length === 15) {
+        document.getElementById('partCheck').innerText = gstin.substring(13, 15);
+      }
+
+      // Update tenant schema slug
+      const slug = trade.toLowerCase().replace(/[^a-z0-9]/g, '_');
+      document.getElementById('tenantSchemaName').innerText = `tenant_${slug}`;
+
+      // Update Rule 46 sample
+      const invFmt = (document.getElementById('inv_format') ? document.getElementById('inv_format').value : 'INV/{YY}/{SEQ:4}').replace('{YY}', '26').replace('{SEQ:4}', '0001');
+      document.getElementById('rule46Sample').innerText = `${invFmt} (≤16 chars)`;
+    }
+
+    function quickDemoFill() {
+      document.getElementById('legal_name').value = 'Veda Enterprise Solutions Private Limited';
+      document.getElementById('trade_name').value = 'Veda Tech';
+      document.getElementById('gstin').value = '27AAACV1234F1Z5';
+      handleGstinChange('27AAACV1234F1Z5');
+      document.getElementById('address').value = 'Plot 45, BKC, Bandra East, Mumbai, Maharashtra, India';
+      document.getElementById('pincode').value = '400001';
+      syncLiveDeck();
+      goToStep(1);
+    }
+
+    // Init
+    syncLiveDeck();
+  </script>
+</body>
+</html>

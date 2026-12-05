@@ -1,0 +1,7 @@
+tunnel: vedavakya
+credentials-file: C:\Users\shado\.cloudflared\203c94cb-c841-486c-98d8-c9140a53e11b.json
+
+ingress:
+  - hostname: zynovatech.shop
+    service: http://127.0.0.1:20202
+  - service: http_status:404

@@ -1,0 +1,68 @@
+{
+  "Quotation_templates/__init__.py": {
+    "mtime": 1791512835.8451376,
+    "seen": 1791514943.5970833,
+    "ast_hash": "ce534d53b7ae99f116a4a0be5a4ae5a9",
+    "semantic_hash": "ce534d53b7ae99f116a4a0be5a4ae5a9"
+  },
+  "Quotation_templates/nexa_template.py": {
+    "mtime": 1791483550.1758451,
+    "seen": 1791514943.5970926,
+    "ast_hash": "b33033d94bffbcba60d8ebce1582a5a4",
+    "semantic_hash": "b33033d94bffbcba60d8ebce1582a5a4"
+  },
+  "Quotation_templates/vedavakya_template.py": {
+    "mtime": 1791404762.2209332,
+    "seen": 1791514943.5970962,
+    "ast_hash": "2e7d6198a04c7bb5deb15b5352fd8df7",
+    "semantic_hash": "2e7d6198a04c7bb5deb15b5352fd8df7"
+  },
+  "Quotation_templates/vyavastha_template.py": {
+    "mtime": 1791404640.0415826,
+    "seen": 1791514943.597099,
+    "ast_hash": "40a2c8700bd2a77d4bea839faf3c5e37",
+    "semantic_hash": "40a2c8700bd2a77d4bea839faf3c5e37"
+  },
+  "proposal_adapter.py": {
+    "mtime": 1791512821.2142274,
+    "seen": 1791514943.597102,
+    "ast_hash": "d4b371b0d7baa45c8ee08dd8370c15b8",
+    "semantic_hash": "d4b371b0d7baa45c8ee08dd8370c15b8"
+  },
+  "proposal_defaults.py": {
+    "mtime": 1791484974.8680336,
+    "seen": 1791514943.597104,
+    "ast_hash": "4fcc4ca61838206ca7f30a5db8a2ff74",
+    "semantic_hash": "4fcc4ca61838206ca7f30a5db8a2ff74"
+  },
+  "proposal_engine.py": {
+    "mtime": 1791512802.301644,
+    "seen": 1791514943.5971062,
+    "ast_hash": "213faad001aa16dac1bb4c8cfe973163",
+    "semantic_hash": "213faad001aa16dac1bb4c8cfe973163"
+  },
+  "proposal_model.py": {
+    "mtime": 1791484934.0575798,
+    "seen": 1791514943.5971081,
+    "ast_hash": "8d6aa5f94a2469d4dbf2ef1a69112fb5",
+    "semantic_hash": "8d6aa5f94a2469d4dbf2ef1a69112fb5"
+  },
+  "proposal_themes.py": {
+    "mtime": 1791485023.0823524,
+    "seen": 1791514943.59711,
+    "ast_hash": "27504dc11636598d14a768fa5cc41ee4",
+    "semantic_hash": "27504dc11636598d14a768fa5cc41ee4"
+  },
+  "proposal_validation.py": {
+    "mtime": 1791484994.4554436,
+    "seen": 1791514943.5971122,
+    "ast_hash": "b0b4b48704ec1b7cd4717d4c83f2130c",
+    "semantic_hash": "b0b4b48704ec1b7cd4717d4c83f2130c"
+  },
+  "quotation_engine.py": {
+    "mtime": 1791224001.3251262,
+    "seen": 1791514943.597114,
+    "ast_hash": "74517bbcc66bcee1d5f95d0745e59556",
+    "semantic_hash": "74517bbcc66bcee1d5f95d0745e59556"
+  }
+}

@@ -1,0 +1,4 @@
+Tunnel credentials written to C:\Users\shado\.cloudflared\203c94cb-c841-486c-98d8-c9140a53e11b.json. cloudflared chose this file based on where your origin certificate was found. Keep this file secret. To revoke these credentials, delete the tunnel.
+
+Created tunnel vedavakya with id 203c94cb-c841-486c-98d8-c9140a53e11b
+2026-06-23T17:07:44Z WRN Your version 2026.6.0 is outdated. We recommend upgrading it to 2026.6.1

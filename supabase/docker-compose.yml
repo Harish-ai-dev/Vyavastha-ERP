@@ -1,0 +1,55 @@
+# Trimmed Supabase Docker Compose (Minimum Load on Local Machine)
+# Runs strictly: Auth (GoTrue ES256) and Kong (API Gateway).
+# PostgreSQL runs natively or in container. Studio runs ONLY on demand via `--profile studio`.
+
+services:
+  kong:
+    image: kong:2.8.1
+    container_name: supabase-kong
+    restart: unless-stopped
+    ports:
+      - "54321:8000"
+    environment:
+      KONG_DATABASE: "off"
+      KONG_DECLARATIVE_CONFIG: /var/lib/kong/kong.yml
+      KONG_DNS_ORDER: LAST,A,CNAME
+      KONG_PLUGINS: request-transformer,cors,key-auth
+    volumes:
+      - ./kong.yml:/var/lib/kong/kong.yml:ro
+
+  auth:
+    image: supabase/gotrue:v2.158.0
+    container_name: supabase-auth
+    restart: unless-stopped
+    depends_on:
+      - kong
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      API_EXTERNAL_URL: ${API_EXTERNAL_URL:-http://127.0.0.1:54321}
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: ${DATABASE_URL:-postgres://postgres:postgres@host.docker.internal:5432/nomo-erp}
+      GOTRUE_SITE_URL: ${SITE_URL:-http://localhost:20202}
+      GOTRUE_URI_ALLOW_LIST: "*"
+      GOTRUE_DISABLE_SIGNUP: "false"
+      GOTRUE_JWT_EXP: 3600
+      GOTRUE_JWT_ALGORITHM: ES256
+      GOTRUE_JWT_KEYS: ${GOTRUE_JWT_KEYS}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  studio:
+    image: supabase/studio:20240729-ec43428
+    container_name: supabase-studio
+    profiles:
+      - studio
+    restart: unless-stopped
+    ports:
+      - "54323:3000"
+    environment:
+      STUDIO_PG_META_URL: http://127.0.0.1:54321/pg
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      SUPABASE_URL: http://127.0.0.1:54321
+      SUPABASE_PUBLIC_URL: http://127.0.0.1:54321
+      SUPABASE_ANON_KEY: ${ANON_KEY}
+      SUPABASE_SERVICE_KEY: ${SERVICE_ROLE_KEY}

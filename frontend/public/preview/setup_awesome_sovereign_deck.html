@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vyavastha ERP — Sovereign Identity & Architecture Deck</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            gold: {
+              DEFAULT: '#C8A97E',
+              300: '#E2CEB1',
+              400: '#D8BC93',
+              500: '#C8A97E',
+              600: '#B8976C',
+              700: '#96764B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #07090E; color: #F8FAFC; }
+    .card-surface {
+      background: #0E131F;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .input-field {
+      background-color: #070A12;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      color: #FFFFFF;
+      transition: all 0.15s ease-in-out;
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: #C8A97E;
+      box-shadow: 0 0 0 2px rgba(200, 169, 126, 0.25);
+    }
+    
+    /* Sovereign Metal Card Styling & 3D Flip */
+    .card-flip-container {
+      perspective: 1200px;
+      height: 236px;
+    }
+    .card-flipper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-style: preserve-3d;
+    }
+    .card-flipper.is-flipped {
+      transform: rotateY(180deg);
+    }
+    .card-front, .card-back {
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      position: absolute;
+      top: 0;
+      left: 0;
+      border-radius: 1rem;
+    }
+    .card-back {
+      transform: rotateY(180deg);
+    }
+
+    .sovereign-card {
+      background: linear-gradient(135deg, #182032 0%, #0E1322 50%, #080B14 100%);
+      border: 1px solid rgba(200, 169, 126, 0.35);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.9), 0 0 20px 0 rgba(200, 169, 126, 0.10);
+      position: relative;
+      overflow: hidden;
+    }
+    .metallic-shine {
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(45deg, transparent 40%, rgba(200, 169, 126, 0.06) 45%, rgba(255, 255, 255, 0.10) 50%, rgba(200, 169, 126, 0.06) 55%, transparent 60%);
+      pointer-events: none;
+      animation: metallicSweep 8s infinite linear;
+    }
+    @keyframes metallicSweep {
+      0% { transform: translateY(-30%) rotate(25deg); }
+      100% { transform: translateY(30%) rotate(25deg); }
+    }
+    .smart-chip {
+      background: linear-gradient(135deg, #E6C89C 0%, #B89058 50%, #8C6A35 100%);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.6), 0 2px 4px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans select-none antialiased">
+
+  <!-- TOP APP BAR -->
+  <header class="h-14 shrink-0 px-6 border-b border-white/[0.06] bg-[#090D17] flex items-center justify-between sticky top-0 z-30">
+    <div class="flex items-center space-x-3.5">
+      <button class="text-neutral-400 hover:text-white transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+
+      <!-- Winged V Brandmark -->
+      <div class="flex items-center space-x-2.5">
+        <svg class="w-7 h-7 text-gold-500" viewBox="0 0 36 36" fill="currentColor">
+          <path d="M18 4L4 10V18C4 25.5 10 32 18 34C26 32 32 25.5 32 18V10L18 4ZM18 8L27 12V17.5C27 22.8 23.2 27.8 18 29.8C12.8 27.8 9 22.8 9 17.5V12L18 8ZM18 13L13 22H16L18 17L20 22H23L18 13Z" />
+        </svg>
+        <span class="text-base font-bold tracking-tight text-white">Vyavastha ERP</span>
+      </div>
+    </div>
+
+    <!-- Stepper In Header (Compact) -->
+    <div class="hidden md:flex items-center space-x-2 text-xs font-mono">
+      <span class="text-gold-500 font-bold" id="headerStepLabel">Step 1: Organization</span>
+      <span class="text-neutral-600">/</span>
+      <span class="text-neutral-400">Phase 1 of 5</span>
+    </div>
+
+    <!-- Right Profile Controls -->
+    <div class="flex items-center space-x-3">
+      <button onclick="quickDemoFill()" class="px-2.5 py-1 rounded-lg border border-gold-500/30 bg-gold-500/10 text-gold-400 hover:bg-gold-500/20 text-xs font-mono transition-all">
+        ⚡ Demo Fill
+      </button>
+      <div class="w-7 h-7 rounded-full bg-gold-500/20 border border-gold-500/40 flex items-center justify-center text-gold-400 text-xs font-bold">
+        A
+      </div>
+    </div>
+  </header>
+
+  <!-- STEPPER PROGRESS BAR -->
+  <div class="w-full max-w-7xl mx-auto px-6 pt-5 pb-3">
+    <div class="flex items-center justify-between relative" id="stepper">
+      <!-- Step 1 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(1)">
+        <div class="w-7 h-7 rounded-full border-2 border-gold-500 text-gold-500 flex items-center justify-center text-xs font-bold bg-[#07090E]" id="stepIcon-1">1</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-gold-500 font-semibold leading-tight">Step 1</div>
+          <div class="text-xs font-bold text-white leading-tight">Organization</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 2 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(2)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-2">2</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 2</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">Fiscal Calendar</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 3 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(3)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-3">3</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 3</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">Series Rules</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 4 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(4)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-4">4</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 4</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">COA Hierarchy</div>
+        </div>
+      </div>
+      <div class="flex-1 h-[1px] bg-white/10 mx-3"></div>
+
+      <!-- Step 5 -->
+      <div class="flex items-center space-x-2 cursor-pointer" onclick="goToStep(5)">
+        <div class="w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]" id="stepIcon-5">5</div>
+        <div>
+          <div class="text-[10px] uppercase font-mono text-neutral-500 font-medium leading-tight">Step 5</div>
+          <div class="text-xs font-semibold text-neutral-400 leading-tight">Confirmation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN WORKSPACE: FORM + THE AWESOME SOVEREIGN IDENTITY & ENGINE DECK -->
+  <main class="flex-1 py-4 px-4 sm:px-6 flex justify-center">
+    <div class="w-full max-w-7xl grid grid-cols-12 gap-8 items-start">
+      
+      <!-- LEFT COLUMN: THE USER'S BELOVED FORM (Col-span-7) -->
+      <div class="col-span-12 lg:col-span-7 card-surface rounded-2xl p-7 sm:p-9 shadow-2xl shadow-black/90">
+        <form id="setupForm" onsubmit="event.preventDefault(); handleNext();" class="space-y-4">
+          
+          <!-- STEP 1: ORGANIZATION -->
+          <div id="pane-1" class="step-pane space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Legal Entity Name</label>
+              <input type="text" id="legal_name" oninput="syncSovereignCard()" value="Veda Enterprise Solutions Private Limited" class="w-full input-field rounded-xl px-4 py-2.5 text-sm" placeholder="Legal Entity Name">
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Trade Name</label>
+              <input type="text" id="trade_name" oninput="syncSovereignCard()" value="Veda Tech" class="w-full input-field rounded-xl px-4 py-2.5 text-sm" placeholder="Trade / Brand Name">
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">GST Scheme</label>
+              <select id="gst_scheme" onchange="syncSovereignCard()" class="w-full input-field rounded-xl px-4 py-2.5 text-sm cursor-pointer">
+                <option value="REGULAR" selected>Regular (Input Tax Credit Eligible)</option>
+                <option value="COMPOSITION">Composition (Flat Rate Turnover)</option>
+                <option value="UNREGISTERED">Unregistered Business</option>
+                <option value="SEZ">Special Economic Zone (SEZ Zero-Rated)</option>
+              </select>
+            </div>
+
+            <!-- GSTIN with Verified Green Badge Inside -->
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">GSTIN (15 Digits)</label>
+              <div class="relative">
+                <input type="text" id="gstin" maxlength="15" value="27AAACV1234F1Z5" oninput="handleGstinChange(this.value)" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono uppercase">
+                <div id="verifiedBadge" class="absolute right-2.5 top-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs px-2.5 py-0.5 rounded-lg flex items-center space-x-1.5 font-medium">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  <span>Verified Regular Taxpayer</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Derived PAN Readonly Field -->
+            <div>
+              <input type="text" id="derived_pan" readonly value="Derived PAN: 27AAACV1234F" class="w-full bg-[#05070D] border border-white/5 rounded-xl px-4 py-2.5 text-xs font-mono text-neutral-400 cursor-not-allowed">
+            </div>
+
+            <!-- Registered Address -->
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Registered Address</label>
+              <input type="text" id="address" oninput="syncSovereignCard()" value="Plot 45, BKC, Bandra East, Mumbai, Maharashtra, India" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+
+            <!-- State and PIN Code Row -->
+            <div class="grid grid-cols-3 gap-3">
+              <div class="col-span-2">
+                <select id="state" onchange="syncSovereignCard()" class="w-full input-field rounded-xl px-4 py-2.5 text-sm cursor-pointer">
+                  <option value="MAHARASHTRA" selected>Maharashtra (State Code 27)</option>
+                  <option value="KARNATAKA">Karnataka (State Code 29)</option>
+                  <option value="DELHI">Delhi (State Code 07)</option>
+                  <option value="TAMIL NADU">Tamil Nadu (State Code 33)</option>
+                  <option value="GUJARAT">Gujarat (State Code 24)</option>
+                </select>
+              </div>
+              <div>
+                <input type="text" id="pincode" maxlength="6" value="400001" placeholder="PIN 400001" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono">
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: FISCAL CALENDAR -->
+          <div id="pane-2" class="step-pane hidden space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Financial Year Start</label>
+              <input type="date" value="2026-04-01" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Books Opening Date</label>
+              <input type="date" value="2026-04-01" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Functional Currency</label>
+              <div class="input-field rounded-xl px-4 py-2.5 text-sm text-neutral-300 flex items-center justify-between">
+                <span>INR — Indian Rupee (₹)</span>
+                <span class="text-xs font-mono text-gold-500">2 Decimals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: SERIES RULES -->
+          <div id="pane-3" class="step-pane hidden space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Sales Tax Invoice Format (GST Rule 46)</label>
+              <input type="text" id="inv_format" oninput="syncSovereignCard()" value="INV/{YY}/{SEQ:4}" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono">
+              <span class="text-[11px] text-neutral-500 mt-1 block">Preview: INV/26/0001 (11/16 chars)</span>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Quotation Format</label>
+              <input type="text" id="qt_format" oninput="syncSovereignCard()" value="QT/{YY}/{SEQ:4}" class="w-full input-field rounded-xl px-4 py-2.5 text-sm font-mono">
+            </div>
+          </div>
+
+          <!-- STEP 4: COA HIERARCHY -->
+          <div id="pane-4" class="step-pane hidden space-y-4">
+            <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Select Baseline Chart of Accounts</label>
+            <div class="p-4 rounded-xl border border-gold-500/60 bg-gold-500/10 flex items-center justify-between">
+              <div>
+                <div class="text-sm font-bold text-white">Standard Indian Commercial</div>
+                <div class="text-xs text-neutral-400">48 Pre-mapped Indian Accounting Standard Ledgers</div>
+              </div>
+              <span class="text-xs font-mono text-gold-400 font-bold">ACTIVE</span>
+            </div>
+          </div>
+
+          <!-- STEP 5: CONFIRMATION -->
+          <div id="pane-5" class="step-pane hidden space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Authorized Signatory Name</label>
+              <input type="text" value="Aditya Kulkarni" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-neutral-300 mb-1.5">Official Designation</label>
+              <input type="text" value="Managing Director" class="w-full input-field rounded-xl px-4 py-2.5 text-sm">
+            </div>
+          </div>
+
+          <!-- PRIMARY ACTION BUTTON (Warm Gold from Screenshot) -->
+          <div class="pt-3">
+            <button type="button" onclick="handleNext()" id="submitBtn" class="w-full bg-[#C8A97E] hover:bg-[#D4BC96] text-[#0A0D14] font-bold text-sm py-3.5 px-6 rounded-xl flex items-center justify-center space-x-2 transition-all shadow-lg shadow-[#C8A97E]/25 active:scale-[0.99]">
+              <span id="btnText">Continue to Fiscal Year</span>
+              <span>→</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- RIGHT COLUMN: THE AWESOME REPLACEMENT: SOVEREIGN DIGITAL PASSPORT & LIVE ERP ENGINE MATRIX -->
+      <div class="col-span-12 lg:col-span-5 card-surface rounded-2xl p-6 sm:p-7 shadow-2xl shadow-black/90 space-y-6 sticky top-20">
+        
+        <!-- Header -->
+        <div class="flex items-center justify-between pb-3 border-b border-white/[0.08]">
+          <div class="flex items-center space-x-2.5">
+            <div class="w-2.5 h-2.5 rounded-full bg-gold-400 animate-pulse"></div>
+            <span class="text-xs font-mono uppercase tracking-wider text-gold-400 font-bold">
+              Enterprise Sovereign Vault
+            </span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <button type="button" onclick="toggleCardFlip()" class="text-[10px] font-mono bg-white/5 hover:bg-white/10 text-gold-400 border border-gold-500/30 px-2.5 py-0.5 rounded-lg flex items-center space-x-1.5 transition-all">
+              <span>🔄</span>
+              <span id="flipBtnText">Flip to KYC QR</span>
+            </button>
+            <span class="text-[10px] font-mono bg-gold-500/10 text-gold-300 border border-gold-500/30 px-2 py-0.5 rounded">
+              Sec. 134 MCA
+            </span>
+          </div>
+        </div>
+
+        <!-- 1. LUXURY SOVEREIGN CORPORATE PASSPORT CARD (WITH 3D FLIP CAPABILITY) -->
+        <div class="card-flip-container select-none">
+          <div class="card-flipper" id="cardFlipper">
+            
+            <!-- FRONT: SOVEREIGN DIGITAL CORPORATE PASSPORT -->
+            <div class="card-front sovereign-card p-5 flex flex-col justify-between">
+              <div class="metallic-shine"></div>
+
+              <!-- Card Top: Chip + Wireless + Brand -->
+              <div class="flex items-start justify-between relative z-10">
+                <div class="flex items-center space-x-3">
+                  <!-- Smart Chip -->
+                  <div class="w-10 h-7 rounded-md smart-chip flex items-center justify-center relative">
+                    <div class="w-full h-[1px] bg-black/30 absolute"></div>
+                    <div class="h-full w-[1px] bg-black/30 absolute"></div>
+                    <div class="w-4 h-3 border border-black/40 rounded-sm"></div>
+                  </div>
+                  <!-- Contactless Symbol -->
+                  <span class="text-gold-400/80 font-mono text-xs font-bold tracking-tighter select-none">)))</span>
+                </div>
+
+                <!-- Crest / Brand -->
+                <div class="flex items-center space-x-1.5 text-right">
+                  <span class="text-[10px] font-mono tracking-widest text-gold-300/80 uppercase">VYAVASTHA ERP</span>
+                  <svg class="w-4 h-4 text-gold-400" viewBox="0 0 36 36" fill="currentColor">
+                    <path d="M18 4L4 10V18C4 25.5 10 32 18 34C26 32 32 25.5 32 18V10L18 4ZM18 8L27 12V17.5C27 22.8 23.2 27.8 18 29.8C12.8 27.8 9 22.8 9 17.5V12L18 8ZM18 13L13 22H16L18 17L20 22H23L18 13Z" />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Card Middle: Legal Entity Name & Trade Name -->
+              <div class="relative z-10 my-1">
+                <div class="text-[9px] font-mono text-gold-400/80 uppercase tracking-wider">Corporate Identity & MCA Registration</div>
+                <div class="text-base sm:text-lg font-bold text-white tracking-tight leading-snug truncate mt-0.5" id="cardLegalName">
+                  Veda Enterprise Solutions Private Limited
+                </div>
+                <div class="text-[11px] text-neutral-400 font-mono mt-0.5 truncate" id="cardTradeName">
+                  Trade ID: Veda Tech • MCA Class: Private Limited
+                </div>
+              </div>
+
+              <!-- Card Bottom: GSTIN, PAN, Jurisdiction & Security Stamp -->
+              <div class="flex items-end justify-between relative z-10 pt-2 border-t border-white/10 font-mono text-[10px]">
+                <div>
+                  <div class="text-neutral-400">GSTIN: <span class="text-gold-300 font-bold" id="cardGstin">27AAACV1234F1Z5</span></div>
+                  <div class="text-neutral-400">PAN: <span class="text-white" id="cardPan">AAACV1234F</span></div>
+                </div>
+                <div class="text-right">
+                  <div class="text-emerald-400 font-bold">STATE: 27 (MH)</div>
+                  <div class="text-[9px] text-neutral-400">TENANT #001 · AES-256</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BACK: STATUTORY VERIFICATION & VENDOR KYC PASS -->
+            <div class="card-back sovereign-card p-5 flex flex-col justify-between">
+              <div class="metallic-shine"></div>
+
+              <!-- Back Top -->
+              <div class="flex items-center justify-between relative z-10 pb-1.5 border-b border-white/10">
+                <div class="flex items-center space-x-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  <span class="text-[10px] font-mono text-gold-300 font-bold uppercase tracking-wider">Instant Vendor KYC Pass</span>
+                </div>
+                <span class="text-[9px] font-mono text-neutral-400">Scan to Verify</span>
+              </div>
+
+              <!-- Back Middle: QR Code + Statutory Metadata -->
+              <div class="grid grid-cols-12 gap-3 items-center relative z-10 my-1">
+                <!-- High Precision SVG QR -->
+                <div class="col-span-4 bg-white p-1.5 rounded-lg shadow flex items-center justify-center">
+                  <svg class="w-full h-auto aspect-square text-black" viewBox="0 0 29 29" fill="currentColor">
+                    <!-- Position Detection Patterns (Top Left, Top Right, Bottom Left) -->
+                    <rect x="0" y="0" width="7" height="7"/>
+                    <rect x="1" y="1" width="5" height="5" fill="white"/>
+                    <rect x="2" y="2" width="3" height="3"/>
+                    <rect x="22" y="0" width="7" height="7"/>
+                    <rect x="23" y="1" width="5" height="5" fill="white"/>
+                    <rect x="24" y="2" width="3" height="3"/>
+                    <rect x="0" y="22" width="7" height="7"/>
+                    <rect x="1" y="23" width="5" height="5" fill="white"/>
+                    <rect x="2" y="24" width="3" height="3"/>
+                    <!-- Data points -->
+                    <rect x="8" y="2" width="2" height="2"/>
+                    <rect x="12" y="1" width="2" height="2"/>
+                    <rect x="16" y="3" width="2" height="2"/>
+                    <rect x="10" y="8" width="2" height="2"/>
+                    <rect x="14" y="9" width="3" height="2"/>
+                    <rect x="9" y="13" width="2" height="3"/>
+                    <rect x="13" y="13" width="3" height="3"/>
+                    <rect x="18" y="12" width="2" height="2"/>
+                    <rect x="10" y="18" width="2" height="2"/>
+                    <rect x="14" y="17" width="2" height="3"/>
+                    <rect x="8" y="24" width="2" height="2"/>
+                    <rect x="12" y="23" width="3" height="2"/>
+                    <rect x="17" y="24" width="2" height="2"/>
+                    <rect x="22" y="9" width="2" height="2"/>
+                    <rect x="25" y="13" width="2" height="2"/>
+                    <rect x="23" y="17" width="3" height="2"/>
+                    <rect x="22" y="23" width="3" height="2"/>
+                  </svg>
+                </div>
+
+                <!-- Statutory Validation Data -->
+                <div class="col-span-8 space-y-1 font-mono text-[9px]">
+                  <div class="text-neutral-300">
+                    <span class="text-neutral-500">MCA Registry:</span> <span class="text-emerald-400 font-bold">Active · RoC Mumbai</span>
+                  </div>
+                  <div class="text-neutral-300">
+                    <span class="text-neutral-500">GST Standing:</span> <span class="text-gold-300 font-bold">Modulo-36 Valid</span>
+                  </div>
+                  <div class="text-neutral-400 truncate">
+                    <span class="text-neutral-500">Public Key:</span> SHA256:7f83b2...e412
+                  </div>
+                  <div class="pt-1 flex items-center space-x-2">
+                    <button type="button" onclick="showToast('📋 Verified KYC Profile link copied to clipboard!')" class="px-2 py-0.5 rounded bg-gold-500/20 hover:bg-gold-500/30 text-gold-300 border border-gold-500/40 text-[9px] transition-all">
+                      📲 Share KYC Link
+                    </button>
+                    <button type="button" onclick="showToast('💳 Pass ready for Apple Wallet / Google Wallet export.')" class="px-2 py-0.5 rounded bg-white/5 hover:bg-white/10 text-neutral-300 border border-white/10 text-[9px] transition-all">
+                      💳 Apple Wallet
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Back Bottom -->
+              <div class="flex items-center justify-between relative z-10 pt-1 border-t border-white/10 font-mono text-[8px] text-neutral-500">
+                <span>Powered by Vyavastha Sovereign Ledger Network</span>
+                <span class="text-emerald-400">Zero-Tamper Guarantee</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- 2. LOGO ON BELOW & CORPORATE IDENTITY HUB -->
+        <div class="pt-2 border-t border-white/[0.08] space-y-4">
+          
+          <!-- Entity Brand Showcase -->
+          <div class="p-4 rounded-xl bg-[#070A12] border border-white/[0.08] flex items-center space-x-4">
+            <!-- Dynamic Logo Crest with Gold Back-Glow -->
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#1A2234] to-[#0A0D14] border border-gold-500/40 flex items-center justify-center shrink-0 shadow-lg shadow-gold-500/10 relative">
+              <div class="w-full h-full rounded-2xl flex items-center justify-center bg-gold-500/10 text-gold-400 font-bold text-lg font-mono" id="brandInitials">
+                VE
+              </div>
+            </div>
+
+            <!-- Entity Title & Verification Details -->
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center space-x-2">
+                <span class="text-xs font-bold text-white truncate" id="brandTradeTitle">
+                  Veda Enterprise
+                </span>
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+              </div>
+              <div class="text-[11px] text-neutral-400 truncate mt-0.5" id="brandLegalTitle">
+                Veda Enterprise Solutions Private Limited
+              </div>
+              <div class="text-[10px] text-gold-400 font-mono mt-1 flex items-center space-x-2">
+                <span id="brandMcaClass">MCA Class: Private Limited</span>
+                <span>•</span>
+                <span id="brandGstState">GST State: 27 (MH)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions Bar (Share, Save vCard, Add to Wallet) -->
+          <div class="grid grid-cols-3 gap-2 text-center">
+            <button
+              type="button"
+              onclick="showToast('📲 Verified Corporate Card link copied! Ready to share via WhatsApp or NFC.')"
+              class="p-2.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/[0.08] transition-all flex flex-col items-center justify-center space-y-1 text-neutral-300 hover:text-white"
+            >
+              <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+              <span class="text-[10px] font-medium">Share Card</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="showToast('📥 Generating official .vcf contact card for your organization...')"
+              class="p-2.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/[0.08] transition-all flex flex-col items-center justify-center space-y-1 text-neutral-300 hover:text-white"
+            >
+              <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+              <span class="text-[10px] font-medium">Save .vCard</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="showToast('💳 Apple Wallet / Google Wallet pass ready for provisioning on setup completion.')"
+              class="p-2.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/[0.08] transition-all flex flex-col items-center justify-center space-y-1 text-neutral-300 hover:text-white"
+            >
+              <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              <span class="text-[10px] font-medium">Add to Wallet</span>
+            </button>
+          </div>
+
+          <!-- Statutory Guarantees & Network Watermark -->
+          <div class="p-3 rounded-xl bg-[#070A12] border border-white/[0.06] flex items-center justify-between text-[10px] font-mono text-neutral-400">
+            <div class="flex items-center space-x-1.5">
+              <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              <span>MCA & GST Validated</span>
+            </div>
+            <span class="text-emerald-400">PostgreSQL RLS Protected</span>
+          </div>
+
+          <!-- Powered by Watermark -->
+          <div class="text-center text-[10px] font-mono text-neutral-500 pt-1">
+            Powered by <span class="text-gold-400 font-semibold">Vyavastha ERP Sovereign Core</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM TRUST FOOTER -->
+    <footer class="mt-8 flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-xs text-neutral-400">
+      <div class="flex items-center space-x-2">
+        <svg class="w-4 h-4 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        <span>Bank-Grade 256-bit Encryption</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <svg class="w-4 h-4 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <span>SOC-2 Certified</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <svg class="w-4 h-4 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+        <span>Reserve Bank Compliant</span>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    let step = 1;
+    const stepNames = [
+      'Organization',
+      'Fiscal Calendar',
+      'Series Rules',
+      'COA Hierarchy',
+      'Confirmation'
+    ];
+
+    function goToStep(num) {
+      if (num < 1 || num > 5) return;
+      document.querySelectorAll('.step-pane').forEach(el => el.classList.add('hidden'));
+      document.getElementById('pane-' + num).classList.remove('hidden');
+      step = num;
+
+      // Update stepper rings
+      for (let i = 1; i <= 5; i++) {
+        const icon = document.getElementById('stepIcon-' + i);
+        if (i === num) {
+          icon.className = 'w-7 h-7 rounded-full border-2 border-gold-500 text-gold-500 flex items-center justify-center text-xs font-bold bg-[#07090E]';
+        } else if (i < num) {
+          icon.className = 'w-7 h-7 rounded-full border border-emerald-400 text-emerald-400 flex items-center justify-center text-xs font-bold bg-[#07090E]';
+          icon.innerText = '✓';
+        } else {
+          icon.className = 'w-7 h-7 rounded-full border border-white/20 text-neutral-400 flex items-center justify-center text-xs font-medium bg-[#07090E]';
+          icon.innerText = i;
+        }
+      }
+
+      document.getElementById('headerStepLabel').innerText = `Step ${num}: ${stepNames[num - 1]}`;
+      document.getElementById('btnText').innerText = num < 5 ? `Continue to ${stepNames[num]}` : 'Initialize Organization & Commit';
+    }
+
+    function handleNext() {
+      if (step < 5) goToStep(step + 1);
+      else alert('🎉 Organization successfully committed under PostgreSQL Row-Level Security!');
+    }
+
+    function handleGstinChange(val) {
+      val = val.toUpperCase().trim();
+      document.getElementById('gstin').value = val;
+      const badge = document.getElementById('verifiedBadge');
+      const panField = document.getElementById('derived_pan');
+
+      if (val.length === 15) {
+        badge.classList.remove('hidden');
+        panField.value = 'Derived PAN: ' + val.substring(2, 12);
+      } else {
+        badge.classList.add('hidden');
+      }
+      syncSovereignCard();
+    }
+
+    function syncSovereignCard() {
+      const legal = document.getElementById('legal_name').value || 'Veda Enterprise Solutions Private Limited';
+      const trade = document.getElementById('trade_name').value || 'Veda Tech';
+      const gstin = document.getElementById('gstin').value || '27AAACV1234F1Z5';
+
+      document.getElementById('cardLegalName').innerText = legal;
+      document.getElementById('cardTradeName').innerText = `Trade ID: ${trade} • MCA Class: Private Limited`;
+      document.getElementById('cardGstin').innerText = gstin;
+      document.getElementById('cardPan').innerText = gstin.length >= 12 ? gstin.substring(2, 12) : 'AAACV1234F';
+
+      // Sync Logo Hub below
+      const words = (trade || legal).split(' ');
+      const initials = words.map(w => w[0]).slice(0, 2).join('').toUpperCase() || 'VE';
+      document.getElementById('brandInitials').innerText = initials;
+      document.getElementById('brandTradeTitle').innerText = trade;
+      document.getElementById('brandLegalTitle').innerText = legal;
+    }
+
+    function quickDemoFill() {
+      document.getElementById('legal_name').value = 'Veda Enterprise Solutions Private Limited';
+      document.getElementById('trade_name').value = 'Veda Tech';
+      document.getElementById('gstin').value = '27AAACV1234F1Z5';
+      handleGstinChange('27AAACV1234F1Z5');
+      document.getElementById('address').value = 'Plot 45, BKC, Bandra East, Mumbai, Maharashtra, India';
+      document.getElementById('pincode').value = '400001';
+      syncSovereignCard();
+      goToStep(1);
+    }
+
+    let isFlipped = false;
+    function toggleCardFlip() {
+      const flipper = document.getElementById('cardFlipper');
+      const btnText = document.getElementById('flipBtnText');
+      isFlipped = !isFlipped;
+      if (isFlipped) {
+        flipper.classList.add('is-flipped');
+        btnText.innerText = 'Flip to Front';
+      } else {
+        flipper.classList.remove('is-flipped');
+        btnText.innerText = 'Flip to KYC QR';
+      }
+    }
+
+    // 3D Card Tilt Tracking on Mouse Move
+    const cardContainer = document.querySelector('.card-flip-container');
+    const flipper = document.getElementById('cardFlipper');
+
+    if (cardContainer && flipper) {
+      cardContainer.addEventListener('mousemove', (e) => {
+        const rect = cardContainer.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotX = ((y - centerY) / centerY) * -10;
+        const rotY = ((x - centerX) / centerX) * 10;
+        flipper.style.transform = isFlipped ? `rotateY(180deg) rotateX(${-rotX}deg) rotateY(${rotY}deg)` : `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+      });
+
+      cardContainer.addEventListener('mouseleave', () => {
+        flipper.style.transform = isFlipped ? 'rotateY(180deg)' : 'none';
+      });
+
+      cardContainer.addEventListener('click', toggleCardFlip);
+    }
+
+    // Toast notification
+    function showToast(msg) {
+      let toast = document.getElementById('toastNotification');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'toastNotification';
+        toast.className = 'fixed bottom-6 right-6 z-50 px-4 py-2.5 rounded-xl bg-[#0E131F]/95 backdrop-blur-md border border-gold-500/40 text-neutral-200 text-xs font-medium shadow-2xl shadow-black/90 flex items-center space-x-2.5 transition-all duration-300 opacity-0 translate-y-3';
+        toast.innerHTML = '<span class="text-emerald-400">✓</span><span id="toastMsg"></span>';
+        document.body.appendChild(toast);
+      }
+      document.getElementById('toastMsg').innerText = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-3');
+      }, 2500);
+    }
+
+    // Init
+    syncSovereignCard();
+  </script>
+</body>
+</html>

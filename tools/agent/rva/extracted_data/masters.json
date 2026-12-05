@@ -1,0 +1,3721 @@
+{
+  "units": [
+    {
+      "Code": 451,
+      "Name": "Units"
+    },
+    {
+      "Code": 455,
+      "Name": "N.A."
+    },
+    {
+      "Code": 1179,
+      "Name": "Pcs."
+    },
+    {
+      "Code": 1180,
+      "Name": "Kgs."
+    },
+    {
+      "Code": 1181,
+      "Name": "Gms."
+    },
+    {
+      "Code": 1182,
+      "Name": "Metre"
+    },
+    {
+      "Code": 1183,
+      "Name": "Dozen"
+    },
+    {
+      "Code": 1184,
+      "Name": "Tonne"
+    }
+  ],
+  "items": [
+    {
+      "Name": "HI FOCUS 2 WAY DOME (0280-DL)",
+      "Code": 1582,
+      "PrintName": "HI FOCUS 2 WAY DOME (0280-DL)",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2500
+    },
+    {
+      "Name": "HI FOCUS WIFI PT CAM 4MP-IPC-SDJ4",
+      "Code": 1584,
+      "PrintName": "HI FOCUS WIFI PT CAM 4MP-IPC-SDJ4",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3263
+    },
+    {
+      "Name": "GEONIX 64GB MEMORY CARD",
+      "Code": 1585,
+      "PrintName": "GEONIX 64GB MEMORY CARD",
+      "PurcPrice": 0,
+      "HSNCode": "8542",
+      "SalePrice": 1,
+      "MRP": 932
+    },
+    {
+      "Name": "HC IPC-TS44N00N3 4MP IP",
+      "Code": 1586,
+      "PrintName": "HC IPC-TS44N00N3 4MP IP",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2669
+    },
+    {
+      "Name": "CP-UNC-TA41L5C-D-V3 4MP IP BULLET CAMERA",
+      "Code": 1588,
+      "PrintName": "CP-UNC-TA41L5C-D-V3 4MP IP BULLET CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3500
+    },
+    {
+      "Name": "Mounting Angle",
+      "Code": 1590,
+      "PrintName": "Mounting Angle",
+      "PurcPrice": 0,
+      "HSNCode": "7216",
+      "SalePrice": 1,
+      "MRP": 500
+    },
+    {
+      "Name": "SPEAKER CABLE",
+      "Code": 1595,
+      "PrintName": "SPEAKER CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "8 PORT NVR",
+      "Code": 1597,
+      "PrintName": "8 PORT NVR",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Sprinkler Pendant/Upright 15mm",
+      "Code": 1605,
+      "PrintName": "Sprinkler Pendant/Upright 15mm",
+      "PurcPrice": 0,
+      "HSNCode": "8424",
+      "SalePrice": 1,
+      "MRP": 268.72
+    },
+    {
+      "Name": "Butterfly Valve PN1.6 80mm",
+      "Code": 1606,
+      "PrintName": "Butterfly Valve PN1.6 80mm",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 3431.04
+    },
+    {
+      "Name": "Butterfly Valve PN1.6 100mm",
+      "Code": 1607,
+      "PrintName": "Butterfly Valve PN1.6 100mm",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 3431.04
+    },
+    {
+      "Name": "Dual Plate Check Valve 80mm",
+      "Code": 1608,
+      "PrintName": "Dual Plate Check Valve 80mm",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 3320.98
+    },
+    {
+      "Name": "GM Branch Pipe 63mm IS:903",
+      "Code": 1609,
+      "PrintName": "GM Branch Pipe 63mm IS:903",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 2047.45
+    },
+    {
+      "Name": "Nozzle for Hose Reel",
+      "Code": 1610,
+      "PrintName": "Nozzle for Hose Reel",
+      "PurcPrice": 0,
+      "HSNCode": "8424",
+      "SalePrice": 1,
+      "MRP": 826
+    },
+    {
+      "Name": "5 Pair Telephone Cable Laying",
+      "Code": 1416,
+      "PrintName": "5 Pair Telephone Cable Laying",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 13
+    },
+    {
+      "Name": "2 Pair Telephone Cable Laying",
+      "Code": 1417,
+      "PrintName": "2 Pair Telephone Cable Laying",
+      "PurcPrice": 0,
+      "HSNCode": "9954",
+      "SalePrice": 1,
+      "MRP": 13
+    },
+    {
+      "Name": "Shifting Charge Of Extensions & Mdf Punc",
+      "Code": 1418,
+      "PrintName": "Shifting Charge Of Extensions & Mdf Punc",
+      "PurcPrice": 0,
+      "HSNCode": "9966",
+      "SalePrice": 1,
+      "MRP": 1800
+    },
+    {
+      "Name": "Speaker Wire Laying",
+      "Code": 1419,
+      "PrintName": "Speaker Wire Laying",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 13
+    },
+    {
+      "Name": "Speaker Installation",
+      "Code": 1420,
+      "PrintName": "Speaker Installation",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 550
+    },
+    {
+      "Name": "Cat-6 Cable Laying",
+      "Code": 1421,
+      "PrintName": "Cat-6 Cable Laying",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 13
+    },
+    {
+      "Name": "Panasonic NS 300 Digital EPABX CPU",
+      "Code": 1424,
+      "PrintName": "Panasonic NS 300 Digital EPABX CPU",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 18000
+    },
+    {
+      "Name": "Repair of Power Supply Unit",
+      "Code": 1425,
+      "PrintName": "Repair of Power Supply Unit",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 10500
+    },
+    {
+      "Name": "Visit, Labour & Installation Charges",
+      "Code": 1426,
+      "PrintName": "Visit, Labour & Installation Charges",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 5000
+    },
+    {
+      "Name": "Sample",
+      "Code": 1276,
+      "PrintName": "Sample",
+      "PurcPrice": 0,
+      "HSNCode": "",
+      "SalePrice": 1,
+      "MRP": 2000
+    },
+    {
+      "Name": "Beetal Telephone Set C-51",
+      "Code": 1277,
+      "PrintName": "Beetal Telephone Set C-51",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 644.92
+    },
+    {
+      "Name": "Beetal Telephone Set M-59",
+      "Code": 1278,
+      "PrintName": "Beetal Telephone Set M-59",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 1059
+    },
+    {
+      "Name": "Assembled Desktop",
+      "Code": 1297,
+      "PrintName": "Assembled Desktop",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 20500
+    },
+    {
+      "Name": "Installation & Commission Charge",
+      "Code": 1298,
+      "PrintName": "Installation & Commission Charge",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 10491
+    },
+    {
+      "Name": "5 Mp Ip Camera",
+      "Code": 1300,
+      "PrintName": "5 Mp Ip Camera",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2839
+    },
+    {
+      "Name": "2 Mp Hd Camera",
+      "Code": 1301,
+      "PrintName": "2 Mp Hd Camera",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2290
+    },
+    {
+      "Name": "Cat-6 Cable 100mtr",
+      "Code": 1302,
+      "PrintName": "Cat-6 Cable 100mtr",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 2373
+    },
+    {
+      "Name": "Installation Charge",
+      "Code": 1303,
+      "PrintName": "Installation Charge",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 847.46
+    },
+    {
+      "Name": "4Tb Hard Disk",
+      "Code": 1304,
+      "PrintName": "4Tb Hard Disk",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 6500
+    },
+    {
+      "Name": "SERVICE CONTRACT OF CCTV CAMERA",
+      "Code": 1306,
+      "PrintName": "SERVICE CONTRACT OF CCTV CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "9985",
+      "SalePrice": 1,
+      "MRP": 9750
+    },
+    {
+      "Name": "EPABX INSTALLATION",
+      "Code": 1307,
+      "PrintName": "EPABX INSTALLATION",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 4500
+    },
+    {
+      "Name": "EPABX NEC SL 2100 3X32",
+      "Code": 1308,
+      "PrintName": "EPABX NEC SL 2100 3X32",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 37200
+    },
+    {
+      "Name": "MDF BOX",
+      "Code": 1309,
+      "PrintName": "MDF BOX",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 2800
+    },
+    {
+      "Name": "OPERATOR CONSOLE KTS",
+      "Code": 1310,
+      "PrintName": "OPERATOR CONSOLE KTS",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 4800
+    },
+    {
+      "Name": "RACK FOR EPABX",
+      "Code": 1311,
+      "PrintName": "RACK FOR EPABX",
+      "PurcPrice": 0,
+      "HSNCode": "8473",
+      "SalePrice": 1,
+      "MRP": 2700
+    },
+    {
+      "Name": "TELEPHONE CABLE 20 PAIR",
+      "Code": 1312,
+      "PrintName": "TELEPHONE CABLE 20 PAIR",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 100
+    },
+    {
+      "Name": "SFB MODULE FOR OPITICAL FIBER",
+      "Code": 1314,
+      "PrintName": "SFB MODULE FOR OPITICAL FIBER",
+      "PurcPrice": 0,
+      "HSNCode": "090011000",
+      "SalePrice": 1,
+      "MRP": 1890
+    },
+    {
+      "Name": "HIKVISION NVR 16CH 1080P",
+      "Code": 1316,
+      "PrintName": "HIKVISION NVR 16CH 1080P",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 10500
+    },
+    {
+      "Name": "HIKVISION 4 MP IP CAMERA",
+      "Code": 1317,
+      "PrintName": "HIKVISION 4 MP IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 4390
+    },
+    {
+      "Name": "6 CORE OPITICAL FIBER CABLE",
+      "Code": 1318,
+      "PrintName": "6 CORE OPITICAL FIBER CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 21
+    },
+    {
+      "Name": "SC TO SC PATCH CODE",
+      "Code": 1319,
+      "PrintName": "SC TO SC PATCH CODE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 380
+    },
+    {
+      "Name": "JC BOX OPTICAL FIBER",
+      "Code": 1320,
+      "PrintName": "JC BOX OPTICAL FIBER",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 230
+    },
+    {
+      "Name": "Q-CAT 6 LAN CABLE",
+      "Code": 1321,
+      "PrintName": "Q-CAT 6 LAN CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 6500
+    },
+    {
+      "Name": "CABLE LAYING CHARGES",
+      "Code": 1322,
+      "PrintName": "CABLE LAYING CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 13
+    },
+    {
+      "Name": "4 PORT POE GIGABIT",
+      "Code": 1323,
+      "PrintName": "4 PORT POE GIGABIT",
+      "PurcPrice": 0,
+      "HSNCode": "3950",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "SPLICING",
+      "Code": 1324,
+      "PrintName": "SPLICING",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 17212
+    },
+    {
+      "Name": "3U RACK WITH ACCESSORIES",
+      "Code": 1325,
+      "PrintName": "3U RACK WITH ACCESSORIES",
+      "PurcPrice": 0,
+      "HSNCode": "8473",
+      "SalePrice": 1,
+      "MRP": 550
+    },
+    {
+      "Name": "RACK FOR NVR",
+      "Code": 1326,
+      "PrintName": "RACK FOR NVR",
+      "PurcPrice": 0,
+      "HSNCode": "8538",
+      "SalePrice": 1,
+      "MRP": 1800
+    },
+    {
+      "Name": "PVC RACK FOR POE",
+      "Code": 1327,
+      "PrintName": "PVC RACK FOR POE",
+      "PurcPrice": 0,
+      "HSNCode": "8413",
+      "SalePrice": 1,
+      "MRP": 980
+    },
+    {
+      "Name": "4 TB HARD DISK",
+      "Code": 1328,
+      "PrintName": "4 TB HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 6800
+    },
+    {
+      "Name": "CAT -6  CABLE 305 MTR",
+      "Code": 1330,
+      "PrintName": "CAT -6  CABLE 305 MTR",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 5762
+    },
+    {
+      "Name": "Pvc Box For Camera",
+      "Code": 1331,
+      "PrintName": "Pvc Box For Camera",
+      "PurcPrice": 0,
+      "HSNCode": "8413",
+      "SalePrice": 1,
+      "MRP": 80
+    },
+    {
+      "Name": "INSTALLATION OF IP CAMERA",
+      "Code": 1332,
+      "PrintName": "INSTALLATION OF IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 500
+    },
+    {
+      "Name": "4MP IP CAMERA Ds-2cd3047 goe",
+      "Code": 1333,
+      "PrintName": "4MP IP CAMERA Ds-2cd3047 goe",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 5490
+    },
+    {
+      "Name": "CAT-6 CABLE",
+      "Code": 1334,
+      "PrintName": "CAT-6 CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 28
+    },
+    {
+      "Name": "8 PORT POE",
+      "Code": 1335,
+      "PrintName": "8 PORT POE",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 3350
+    },
+    {
+      "Name": "50 PAIR MDF BOX",
+      "Code": 1336,
+      "PrintName": "50 PAIR MDF BOX",
+      "PurcPrice": 0,
+      "HSNCode": "4411",
+      "SalePrice": 1,
+      "MRP": 2250
+    },
+    {
+      "Name": "RJ-11 MODULE WITH BOX",
+      "Code": 1337,
+      "PrintName": "RJ-11 MODULE WITH BOX",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 110
+    },
+    {
+      "Name": "TELEPHONE CABLE LAYING",
+      "Code": 1338,
+      "PrintName": "TELEPHONE CABLE LAYING",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 13
+    },
+    {
+      "Name": "FINGERTIPS LOCK K-90PRO",
+      "Code": 1339,
+      "PrintName": "FINGERTIPS LOCK K-90PRO",
+      "PurcPrice": 0,
+      "HSNCode": "8543",
+      "SalePrice": 1,
+      "MRP": 5800
+    },
+    {
+      "Name": "LOCK SWITCH",
+      "Code": 1340,
+      "PrintName": "LOCK SWITCH",
+      "PurcPrice": 0,
+      "HSNCode": "8543",
+      "SalePrice": 1,
+      "MRP": 3000
+    },
+    {
+      "Name": "LABOUR CHARGES",
+      "Code": 1341,
+      "PrintName": "LABOUR CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9985",
+      "SalePrice": 1,
+      "MRP": 2700
+    },
+    {
+      "Name": "HIKIVISION 4MP IP CCTV CAMERA BULLET",
+      "Code": 1343,
+      "PrintName": "HIKIVISION 4MP IP CCTV CAMERA BULLET",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3620
+    },
+    {
+      "Name": "D-LINK",
+      "Code": 1345,
+      "PrintName": "D-LINK",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 6356
+    },
+    {
+      "Name": "REPAIRING AND INSTALLATION CHARGES",
+      "Code": 1346,
+      "PrintName": "REPAIRING AND INSTALLATION CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 2200
+    },
+    {
+      "Name": "REPAIR OF NVR",
+      "Code": 1349,
+      "PrintName": "REPAIR OF NVR",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 7700
+    },
+    {
+      "Name": "CCTV POE",
+      "Code": 1350,
+      "PrintName": "CCTV POE",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 9100
+    },
+    {
+      "Name": "2 MP HD CAMERA PRAMA PT-HTD70FOE-LPFS",
+      "Code": 1351,
+      "PrintName": "2 MP HD CAMERA PRAMA PT-HTD70FOE-LPFS",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1220
+    },
+    {
+      "Name": "HD CCTV CAMERA INSTALLATION CHARGES",
+      "Code": 1352,
+      "PrintName": "HD CCTV CAMERA INSTALLATION CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 450
+    },
+    {
+      "Name": "1 TB HARD DISK",
+      "Code": 1353,
+      "PrintName": "1 TB HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 2966
+    },
+    {
+      "Name": "HIKVISION 32 CHANNAL DVR",
+      "Code": 1355,
+      "PrintName": "HIKVISION 32 CHANNAL DVR",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 22000
+    },
+    {
+      "Name": "5 MP HD CAMERA",
+      "Code": 1356,
+      "PrintName": "5 MP HD CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1400
+    },
+    {
+      "Name": "8 TB HARD DISK",
+      "Code": 1357,
+      "PrintName": "8 TB HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "VIDEO BALOON",
+      "Code": 1358,
+      "PrintName": "VIDEO BALOON",
+      "PurcPrice": 0,
+      "HSNCode": "8543",
+      "SalePrice": 1,
+      "MRP": 110
+    },
+    {
+      "Name": "SUPPLY",
+      "Code": 1359,
+      "PrintName": "SUPPLY",
+      "PurcPrice": 0,
+      "HSNCode": "8537",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "POWER SUPPLT",
+      "Code": 1360,
+      "PrintName": "POWER SUPPLT",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "MONITOR  21.5 TFT",
+      "Code": 1361,
+      "PrintName": "MONITOR  21.5 TFT",
+      "PurcPrice": 0,
+      "HSNCode": "8528",
+      "SalePrice": 1,
+      "MRP": 3950
+    },
+    {
+      "Name": "Cable Laying & Mdf Krone Punching",
+      "Code": 1362,
+      "PrintName": "Cable Laying & Mdf Krone Punching",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "MDF BOX WITH KRONE STRIP",
+      "Code": 1363,
+      "PrintName": "MDF BOX WITH KRONE STRIP",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "4 MP IP CAMERA",
+      "Code": 1365,
+      "PrintName": "4 MP IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 5425
+    },
+    {
+      "Name": "ANNUAL MAINTANCE CONTRACT OF EPBAX",
+      "Code": 1367,
+      "PrintName": "ANNUAL MAINTANCE CONTRACT OF EPBAX",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 6500
+    },
+    {
+      "Name": "SUPPLY AMPLIFIR 250 WATTS",
+      "Code": 1372,
+      "PrintName": "SUPPLY AMPLIFIR 250 WATTS",
+      "PurcPrice": 0,
+      "HSNCode": "8518",
+      "SalePrice": 1,
+      "MRP": 17100
+    },
+    {
+      "Name": "15 WATTS HI FREQUENCY SPEAKER",
+      "Code": 1373,
+      "PrintName": "15 WATTS HI FREQUENCY SPEAKER",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 9150
+    },
+    {
+      "Name": "CABLE LAYING",
+      "Code": 1374,
+      "PrintName": "CABLE LAYING",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 850
+    },
+    {
+      "Name": "CABLE WITH MIC",
+      "Code": 1375,
+      "PrintName": "CABLE WITH MIC",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 1450
+    },
+    {
+      "Name": "HIKVISION 8 CHANNEL NVR",
+      "Code": 1376,
+      "PrintName": "HIKVISION 8 CHANNEL NVR",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 6900
+    },
+    {
+      "Name": "TOSHIBA 1TP AV HIKVISION",
+      "Code": 1377,
+      "PrintName": "TOSHIBA 1TP AV HIKVISION",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 4200
+    },
+    {
+      "Name": "IP CAMERA CCTV INSTALLATION",
+      "Code": 1378,
+      "PrintName": "IP CAMERA CCTV INSTALLATION",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 550
+    },
+    {
+      "Name": "PVC BOX FOR CAMERA CCTV CAMERA",
+      "Code": 1379,
+      "PrintName": "PVC BOX FOR CAMERA CCTV CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "3917",
+      "SalePrice": 1,
+      "MRP": 70
+    },
+    {
+      "Name": "RJ-45 CONNECTORS D-LINK",
+      "Code": 1380,
+      "PrintName": "RJ-45 CONNECTORS D-LINK",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 8
+    },
+    {
+      "Name": "8 PORT GIGABIT HIKVISION",
+      "Code": 1381,
+      "PrintName": "8 PORT GIGABIT HIKVISION",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 3680
+    },
+    {
+      "Name": "CAMERA 4MP STARLIGHT HIKVISION",
+      "Code": 1383,
+      "PrintName": "CAMERA 4MP STARLIGHT HIKVISION",
+      "PurcPrice": 0,
+      "HSNCode": "8531",
+      "SalePrice": 1,
+      "MRP": 4200
+    },
+    {
+      "Name": "PVC BOX FITTING & CAMERA INSTALLATION",
+      "Code": 1384,
+      "PrintName": "PVC BOX FITTING & CAMERA INSTALLATION",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 450
+    },
+    {
+      "Name": "NVR CP PLUS CP-UNR-4K4324-I 32 CHANNEL",
+      "Code": 1388,
+      "PrintName": "NVR CP PLUS CP-UNR-4K4324-I 32 CHANNEL",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 24800
+    },
+    {
+      "Name": "COURIER CHARGES",
+      "Code": 1389,
+      "PrintName": "COURIER CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9968",
+      "SalePrice": 1,
+      "MRP": 600
+    },
+    {
+      "Name": "FIRE EXTINGUISHER CYLINDER REFFILE ABC",
+      "Code": 1391,
+      "PrintName": "FIRE EXTINGUISHER CYLINDER REFFILE ABC",
+      "PurcPrice": 0,
+      "HSNCode": "8424",
+      "SalePrice": 1,
+      "MRP": 450
+    },
+    {
+      "Name": "16 CHANNEL NVR DAHUA 2HDD FK",
+      "Code": 1392,
+      "PrintName": "16 CHANNEL NVR DAHUA 2HDD FK",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 5508.47
+    },
+    {
+      "Name": "DAHUA 1MP BULLET IR B1A11P",
+      "Code": 1393,
+      "PrintName": "DAHUA 1MP BULLET IR B1A11P",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2076.27
+    },
+    {
+      "Name": "HIFOCUS CAT-6 CABLE FOR OUTDOOR",
+      "Code": 1394,
+      "PrintName": "HIFOCUS CAT-6 CABLE FOR OUTDOOR",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 40.13
+    },
+    {
+      "Name": "(Ubiquity) USW-Pro-48-PoE (48 Poe,600w)",
+      "Code": 1396,
+      "PrintName": "(Ubiquity) USW-Pro-48-PoE (48 Poe,600w)",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 115000
+    },
+    {
+      "Name": "(Ubiquity) USW-24-PoE (16 Poe, 95w, (2)",
+      "Code": 1397,
+      "PrintName": "(Ubiquity) USW-24-PoE (16 Poe, 95w, (2)",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 43500
+    },
+    {
+      "Name": "(Eaton) 5p 1500 UPS (Model -9px1500irt2u",
+      "Code": 1398,
+      "PrintName": "(Eaton) 5p 1500 UPS (Model -9px1500irt2u",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 41800
+    },
+    {
+      "Name": "(Eaton) Network Card for Eaton (SNMP",
+      "Code": 1399,
+      "PrintName": "(Eaton) Network Card for Eaton (SNMP",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 17829
+    },
+    {
+      "Name": "(Ubiquity) U6+-Mesh-US (Access Point)",
+      "Code": 1400,
+      "PrintName": "(Ubiquity) U6+-Mesh-US (Access Point)",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 26200
+    },
+    {
+      "Name": "15 U Rack With Accessories",
+      "Code": 1401,
+      "PrintName": "15 U Rack With Accessories",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 15600
+    },
+    {
+      "Name": "32 CHANNAL NVR",
+      "Code": 1402,
+      "PrintName": "32 CHANNAL NVR",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 18000
+    },
+    {
+      "Name": "SERVICE CHARGE NETWORKING &SERVER",
+      "Code": 1403,
+      "PrintName": "SERVICE CHARGE NETWORKING &SERVER",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "SERVIVE  CHARGE CCTV CAMERA",
+      "Code": 1404,
+      "PrintName": "SERVIVE  CHARGE CCTV CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Krone Punching & Telephone Installation",
+      "Code": 1405,
+      "PrintName": "Krone Punching & Telephone Installation",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "8 PORT POWER SUPPLY",
+      "Code": 1406,
+      "PrintName": "8 PORT POWER SUPPLY",
+      "PurcPrice": 0,
+      "HSNCode": "9030",
+      "SalePrice": 1,
+      "MRP": 1350
+    },
+    {
+      "Name": "CPU CARD FOR ALCATLE EPABX SYSTEM",
+      "Code": 1408,
+      "PrintName": "CPU CARD FOR ALCATLE EPABX SYSTEM",
+      "PurcPrice": 0,
+      "HSNCode": "3921",
+      "SalePrice": 1,
+      "MRP": 22500
+    },
+    {
+      "Name": "VISIT AND INSTALLATION CHARGES",
+      "Code": 1409,
+      "PrintName": "VISIT AND INSTALLATION CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "3921",
+      "SalePrice": 1,
+      "MRP": 2500
+    },
+    {
+      "Name": "POWER SUPPLY UNIT",
+      "Code": 1410,
+      "PrintName": "POWER SUPPLY UNIT",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 850
+    },
+    {
+      "Name": "VIDEO BALOON & BNC DC",
+      "Code": 1411,
+      "PrintName": "VIDEO BALOON & BNC DC",
+      "PurcPrice": 0,
+      "HSNCode": "8529",
+      "SalePrice": 1,
+      "MRP": 110
+    },
+    {
+      "Name": "REPAIRING OF CCTV CAMERA",
+      "Code": 1412,
+      "PrintName": "REPAIRING OF CCTV CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 900
+    },
+    {
+      "Name": "3MP  HD CAMERA",
+      "Code": 1415,
+      "PrintName": "3MP  HD CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1567
+    },
+    {
+      "Name": "REPAIRING COST OF PANASONIC EPABX SYSTEM",
+      "Code": 1428,
+      "PrintName": "REPAIRING COST OF PANASONIC EPABX SYSTEM",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 21186
+    },
+    {
+      "Name": "Panasonic EPABX Ns. 300 Digital Epabx",
+      "Code": 1429,
+      "PrintName": "Panasonic EPABX Ns. 300 Digital Epabx",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 21186
+    },
+    {
+      "Name": "CPU Card for Panasonic Digital Epabx",
+      "Code": 1430,
+      "PrintName": "CPU Card for Panasonic Digital Epabx",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 18000
+    },
+    {
+      "Name": "Repairing Cost Of MotherBoard",
+      "Code": 1431,
+      "PrintName": "Repairing Cost Of MotherBoard",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 3186
+    },
+    {
+      "Name": "Service Contract For Alcatel Epabx",
+      "Code": 1432,
+      "PrintName": "Service Contract For Alcatel Epabx System",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 6800
+    },
+    {
+      "Name": "Service Contact of Epabx System",
+      "Code": 1434,
+      "PrintName": "Service Contact of Epabx System",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 8500
+    },
+    {
+      "Name": "4 PORT POE",
+      "Code": 1436,
+      "PrintName": "4 PORT POE",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 1650
+    },
+    {
+      "Name": "ANNUAL MAINTENANCE CONTRACT OF CCTV",
+      "Code": 1437,
+      "PrintName": "ANNUAL MAINTENANCE CONTRACT OF CCTV",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 8400
+    },
+    {
+      "Name": "CABLE LAYING & INSTALLATION",
+      "Code": 1438,
+      "PrintName": "CABLE LAYING & INSTALLATION",
+      "PurcPrice": 0,
+      "HSNCode": "9954",
+      "SalePrice": 1,
+      "MRP": 2000
+    },
+    {
+      "Name": "CABLE LAYING WITH CONDUIT PIPE",
+      "Code": 1439,
+      "PrintName": "CABLE LAYING WITH CONDUIT PIPE",
+      "PurcPrice": 0,
+      "HSNCode": "9954",
+      "SalePrice": 1,
+      "MRP": 4200
+    },
+    {
+      "Name": "KRONA STRIP",
+      "Code": 1440,
+      "PrintName": "KRONA STRIP",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 1800
+    },
+    {
+      "Name": "TELEPHONE SET",
+      "Code": 1441,
+      "PrintName": "TELEPHONE SET",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 670
+    },
+    {
+      "Name": "TP-LINK ROUTER",
+      "Code": 1442,
+      "PrintName": "TP-LINK ROUTER",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 1980
+    },
+    {
+      "Name": "HD DVR 04 PORT",
+      "Code": 1444,
+      "PrintName": "HD DVR 04 PORT",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 5508
+    },
+    {
+      "Name": "2MP HD CAMERA",
+      "Code": 1445,
+      "PrintName": "2MP HD CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1196
+    },
+    {
+      "Name": "FITTING CHARGES SPEAKER",
+      "Code": 1447,
+      "PrintName": "FITTING CHARGES SPEAKER",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 500
+    },
+    {
+      "Name": "SHIFTING & INSTALLATION CHARGES",
+      "Code": 1448,
+      "PrintName": "SHIFTING & INSTALLATION CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9873",
+      "SalePrice": 1,
+      "MRP": 500
+    },
+    {
+      "Name": "RACK FITTING & HARD DISK",
+      "Code": 1450,
+      "PrintName": "RACK FITTING & HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8473",
+      "SalePrice": 1,
+      "MRP": 1500
+    },
+    {
+      "Name": "20 PAIR  TELEPHONE WIRE",
+      "Code": 1451,
+      "PrintName": "20 PAIR  TELEPHONE WIRE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 110
+    },
+    {
+      "Name": "RJ45 JACK",
+      "Code": 1452,
+      "PrintName": "RJ45 JACK",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 550
+    },
+    {
+      "Name": "OPTICAL FIBER CABLE",
+      "Code": 1453,
+      "PrintName": "OPTICAL FIBER CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 21.5
+    },
+    {
+      "Name": "WIFI DOME IP CAMERA",
+      "Code": 1454,
+      "PrintName": "WIFI DOME IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2350
+    },
+    {
+      "Name": "ANNUAL MAINTANCE CHARGES",
+      "Code": 1456,
+      "PrintName": "ANNUAL MAINTANCE CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 3500
+    },
+    {
+      "Name": "SHIFTING & INTERCOM",
+      "Code": 1462,
+      "PrintName": "SHIFTING & INTERCOM",
+      "PurcPrice": 0,
+      "HSNCode": "9873",
+      "SalePrice": 1,
+      "MRP": 500
+    },
+    {
+      "Name": "P2P  ACCESS POINT",
+      "Code": 1464,
+      "PrintName": "P2P  ACCESS POINT",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Configuration of All Access Point",
+      "Code": 1465,
+      "PrintName": "Configuration of All Access Point",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "SPEAKER",
+      "Code": 1472,
+      "PrintName": "SPEAKER",
+      "PurcPrice": 0,
+      "HSNCode": "8518",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "SPEAKER AHUJA",
+      "Code": 1473,
+      "PrintName": "SPEAKER AHUJA",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 1830
+    },
+    {
+      "Name": "TELEPHONE REPAIR",
+      "Code": 1474,
+      "PrintName": "TELEPHONE REPAIR",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 500
+    },
+    {
+      "Name": "EPABX REPAIRING CHARGES",
+      "Code": 1475,
+      "PrintName": "EPABX REPAIRING CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 4500
+    },
+    {
+      "Name": "2 PAIR TELEPHONE CABLE",
+      "Code": 1476,
+      "PrintName": "2 PAIR TELEPHONE CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "COIL CORD",
+      "Code": 1477,
+      "PrintName": "COIL CORD",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "2 MP IP CAMERA",
+      "Code": 1479,
+      "PrintName": "2 MP IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2250
+    },
+    {
+      "Name": "3+1 CABLE",
+      "Code": 1480,
+      "PrintName": "3+1 CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "HDMI CABLE",
+      "Code": 1481,
+      "PrintName": "HDMI CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 580
+    },
+    {
+      "Name": "INVERTOR ON GRID SOLAR",
+      "Code": 1482,
+      "PrintName": "INVERTOR ON GRID SOLAR",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "BIFACIAL SOLAR PANELTOPCON",
+      "Code": 1483,
+      "PrintName": "BIFACIAL SOLAR PANELTOPCON",
+      "PurcPrice": 0,
+      "HSNCode": "8541",
+      "SalePrice": 1,
+      "MRP": 5200
+    },
+    {
+      "Name": "TELEPHONE ACCESSORIES",
+      "Code": 1488,
+      "PrintName": "TELEPHONE ACCESSORIES",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "HD CAMERA NIGHT COLOR",
+      "Code": 1492,
+      "PrintName": "HD CAMERA NIGHT COLOR",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1400
+    },
+    {
+      "Name": "RACK FITTING & SHIFTING",
+      "Code": 1493,
+      "PrintName": "RACK FITTING & SHIFTING",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 2800
+    },
+    {
+      "Name": "CAT -6 CABLE      305 MTR ROLL",
+      "Code": 1494,
+      "PrintName": "CAT -6 CABLE      305 MTR ROLL",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "USB TO LAN CONVERTOR",
+      "Code": 1495,
+      "PrintName": "USB TO LAN CONVERTOR",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 930
+    },
+    {
+      "Name": "HDMI TO LAN CONVERTOR",
+      "Code": 1496,
+      "PrintName": "HDMI TO LAN CONVERTOR",
+      "PurcPrice": 0,
+      "HSNCode": "8543",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "3 TB HARD DISK",
+      "Code": 1497,
+      "PrintName": "3 TB HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "CAT -6",
+      "Code": 1498,
+      "PrintName": "CAT -6",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "CAT -6 CABLE",
+      "Code": 1499,
+      "PrintName": "CAT -6 CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 28
+    },
+    {
+      "Name": "ACCESSORIES",
+      "Code": 1500,
+      "PrintName": "ACCESSORIES",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "HANDLE & NOZZEL",
+      "Code": 1501,
+      "PrintName": "HANDLE & NOZZEL",
+      "PurcPrice": 0,
+      "HSNCode": "8424",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "OPTICAL FIBER",
+      "Code": 1504,
+      "PrintName": "OPTICAL FIBER",
+      "PurcPrice": 0,
+      "HSNCode": "9001",
+      "SalePrice": 1,
+      "MRP": 22
+    },
+    {
+      "Name": "3 MP IP CAMERA",
+      "Code": 1505,
+      "PrintName": "3 MP IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "POWER CABLE",
+      "Code": 1507,
+      "PrintName": "POWER CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 80
+    },
+    {
+      "Name": "UPS BATTERY",
+      "Code": 1508,
+      "PrintName": "UPS BATTERY",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "DUPLEX PATCH CORD LC-SC",
+      "Code": 1509,
+      "PrintName": "DUPLEX PATCH CORD LC-SC",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 100
+    },
+    {
+      "Name": "LED MONITERS",
+      "Code": 1510,
+      "PrintName": "LED MONITERS",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 1500
+    },
+    {
+      "Name": "4U RACK",
+      "Code": 1511,
+      "PrintName": "4U RACK",
+      "PurcPrice": 0,
+      "HSNCode": "8473",
+      "SalePrice": 1,
+      "MRP": 4000
+    },
+    {
+      "Name": "COMPUTER REPAIR",
+      "Code": 1512,
+      "PrintName": "COMPUTER REPAIR",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Camera Repair  & Password Reset",
+      "Code": 1517,
+      "PrintName": "Camera Repair  & Password Reset",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Rep & Maint of Integrated Intrusion Prev",
+      "Code": 1519,
+      "PrintName": "Rep & Maint of Integrated Intrusion Prev",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Panasonic Cordless Phone",
+      "Code": 1522,
+      "PrintName": "Panasonic Cordless Phone",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "16 Channal NVR  4K",
+      "Code": 1524,
+      "PrintName": "16 Channal NVR  4K",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "XVR 16 Channel",
+      "Code": 1525,
+      "PrintName": "XVR 16 Channel",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 6850
+    },
+    {
+      "Name": "Wireless Mouse",
+      "Code": 1526,
+      "PrintName": "Wireless Mouse",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 550
+    },
+    {
+      "Name": "4G Router",
+      "Code": 1527,
+      "PrintName": "4G Router",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 2400
+    },
+    {
+      "Name": "DC Pines",
+      "Code": 1528,
+      "PrintName": "DC Pines",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 50
+    },
+    {
+      "Name": "4 G WIFI CAMERA",
+      "Code": 1530,
+      "PrintName": "4 G WIFI CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "128 GB  MEMORY CARD",
+      "Code": 1531,
+      "PrintName": "128 GB  MEMORY CARD",
+      "PurcPrice": 0,
+      "HSNCode": "8523",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "REPAIRING COST OF NETWORKING SYSTEM",
+      "Code": 1533,
+      "PrintName": "REPAIRING COST OF NETWORKING SYSTEM",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "FCT DEVICE",
+      "Code": 1534,
+      "PrintName": "FCT DEVICE",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "GOPI 2900 WATT TUBULAR HEATER",
+      "Code": 1535,
+      "PrintName": "GOPI 2900 WATT TUBULAR HEATER",
+      "PurcPrice": 0,
+      "HSNCode": "8516.",
+      "SalePrice": 1,
+      "MRP": 2966.1
+    },
+    {
+      "Name": "CROWN 2400 WATT LIQUID FILLED HEATER",
+      "Code": 1536,
+      "PrintName": "CROWN 2400 WATT LIQUID FILLED HEATER",
+      "PurcPrice": 0,
+      "HSNCode": "8516",
+      "SalePrice": 1,
+      "MRP": 13347.46
+    },
+    {
+      "Name": "4MP IP CAMERA PRAMA PT-NC-140D3-WNM(D2)",
+      "Code": 1537,
+      "PrintName": "4MP IP CAMERA PRAMA PT-NC-140D3-WNM(D2)",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3390
+    },
+    {
+      "Name": "NETGEAR-SWITCH GS110TP-8PORT POE",
+      "Code": 1538,
+      "PrintName": "NETGEAR-SWITCH GS110TP-8PORT POE",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 10800
+    },
+    {
+      "Name": "NVR CONFIGURATIONS",
+      "Code": 1541,
+      "PrintName": "NVR CONFIGURATIONS",
+      "PurcPrice": 0,
+      "HSNCode": "8887",
+      "SalePrice": 1,
+      "MRP": 2000
+    },
+    {
+      "Name": "Hifous 3MP Ip Camera  (0280-DL)",
+      "Code": 1569,
+      "PrintName": "Hifous 3MP Ip Camera  (0280-DL)",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1780
+    },
+    {
+      "Name": "HiFocus 4MP IP Camera (00N3PE-DL)",
+      "Code": 1570,
+      "PrintName": "HiFocus 4MP IP Camera (00N3PE-DL)",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2669
+    },
+    {
+      "Name": "HI FOCUS NVR 4CH-4104TL-B",
+      "Code": 1572,
+      "PrintName": "HI FOCUS NVR 4CH-4104TL-B",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 2797
+    },
+    {
+      "Name": "HI FOCUS NVR 8CH-4108TL-B",
+      "Code": 1573,
+      "PrintName": "HI FOCUS NVR 8CH-4108TL-B",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3305
+    },
+    {
+      "Name": "HI FOCUS 4PORT POE -S04E2-65WH",
+      "Code": 1574,
+      "PrintName": "HI FOCUS 4PORT POE -S04E2-65WH",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 847
+    },
+    {
+      "Name": "HI FOCUS 8PORT POE-S08E2-120WH",
+      "Code": 1575,
+      "PrintName": "HI FOCUS 8PORT POE-S08E2-120WH",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1059
+    },
+    {
+      "Name": "HI FOCUS SMPS 10AMP-PSF1210H",
+      "Code": 1576,
+      "PrintName": "HI FOCUS SMPS 10AMP-PSF1210H",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 305
+    },
+    {
+      "Name": "HI FOCUS 3MP IP BULLET  (0600 )",
+      "Code": 1577,
+      "PrintName": "",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1822
+    },
+    {
+      "Name": "HI FOCUS 4MP IP BULLET (0400-DL)",
+      "Code": 1578,
+      "PrintName": "HI FOCUS 4MP IP BULLET (0400-DL)",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3050.01
+    },
+    {
+      "Name": "Cordless Mouse",
+      "Code": 1647,
+      "PrintName": "Cordless Mouse",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "LED TV STAND",
+      "Code": 1648,
+      "PrintName": "LED TV STAND",
+      "PurcPrice": 0,
+      "HSNCode": "8302",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "LED TV STAND 1",
+      "Code": 1649,
+      "PrintName": "LED TV STAND 1",
+      "PurcPrice": 0,
+      "HSNCode": "8529",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Power Strip",
+      "Code": 1650,
+      "PrintName": "Power Strip",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "RJ -45  MODULE WITH  SOCKET",
+      "Code": 1653,
+      "PrintName": "RJ -45  MODULE WITH  SOCKET",
+      "PurcPrice": 0,
+      "HSNCode": "8536",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Hanging Clump",
+      "Code": 1672,
+      "PrintName": "Hanging Clump",
+      "PurcPrice": 0,
+      "HSNCode": "7326",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Rack",
+      "Code": 1675,
+      "PrintName": "Rack",
+      "PurcPrice": 0,
+      "HSNCode": "8473",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "3 MP IP CAMERA HIFOCUS",
+      "Code": 1677,
+      "PrintName": "3 MP IP CAMERA HIFOCUS",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 2400
+    },
+    {
+      "Name": "4MP IP CAMERA PRAMA PT-NC140D3-WNM(D2)",
+      "Code": 1678,
+      "PrintName": "4MP IP CAMERA PRAMA PT-NC140D3-WNM(D2)",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 3350
+    },
+    {
+      "Name": "Repair BF Valve 80/100mm",
+      "Code": 1611,
+      "PrintName": "Repair BF Valve 80/100mm",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 590
+    },
+    {
+      "Name": "Repair NRV 100mm",
+      "Code": 1612,
+      "PrintName": "Repair NRV 100mm",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 885
+    },
+    {
+      "Name": "Repair NRV 80mm",
+      "Code": 1613,
+      "PrintName": "Repair NRV 80mm",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 767
+    },
+    {
+      "Name": "Greasing Repair Hose Reel Drum",
+      "Code": 1614,
+      "PrintName": "Greasing Repair Hose Reel Drum",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 991.2
+    },
+    {
+      "Name": "Cap Cover Chain Hydrant Valve",
+      "Code": 1615,
+      "PrintName": "Cap Cover Chain Hydrant Valve",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 653.72
+    },
+    {
+      "Name": "Hose Reel Drum Complete",
+      "Code": 1616,
+      "PrintName": "Hose Reel Drum Complete",
+      "PurcPrice": 0,
+      "HSNCode": "8424",
+      "SalePrice": 1,
+      "MRP": 8850
+    },
+    {
+      "Name": "8 Killo Watt Invertor",
+      "Code": 1641,
+      "PrintName": "8 Killo Watt Invertor",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "CAT -6 CABLE  ROLL",
+      "Code": 1642,
+      "PrintName": "CAT -6 CABLE  ROLL",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 9500
+    },
+    {
+      "Name": "5 Killo Watt    HYBRID  SYSTEM",
+      "Code": 1644,
+      "PrintName": "5 Killo Watt    HYBRID  SYSTEM",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 330000
+    },
+    {
+      "Name": "5 KILLO WATT  ON-GRID  SOLAR SYSTEM",
+      "Code": 1645,
+      "PrintName": "5 KILLO WATT  ON-GRID  SOLAR SYSTEM",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 218000
+    },
+    {
+      "Name": "Metal Primer Coat Steel/Iron",
+      "Code": 1617,
+      "PrintName": "Metal Primer Coat Steel/Iron",
+      "PurcPrice": 0,
+      "HSNCode": "9954",
+      "SalePrice": 1,
+      "MRP": 25.28
+    },
+    {
+      "Name": "8 Channel NVR  CP-PLUS",
+      "Code": 1618,
+      "PrintName": "8 Channel NVR  CP-PLUS",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 6800
+    },
+    {
+      "Name": "6 TB HARD DISK",
+      "Code": 1619,
+      "PrintName": "6 TB HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 18000
+    },
+    {
+      "Name": "Painting Synthetic Enamel Coats",
+      "Code": 1620,
+      "PrintName": "Painting Synthetic Enamel Coats",
+      "PurcPrice": 0,
+      "HSNCode": "9954",
+      "SalePrice": 1,
+      "MRP": 67.42
+    },
+    {
+      "Name": "Provinding And Fixing Hydraulic Pipe",
+      "Code": 1621,
+      "PrintName": "Provinding And Fixing Hydraulic Pipe",
+      "PurcPrice": 0,
+      "HSNCode": "7307",
+      "SalePrice": 1,
+      "MRP": 1534
+    },
+    {
+      "Name": "Provinding And Fixing Hydrant Handle",
+      "Code": 1622,
+      "PrintName": "Provinding And Fixing Hydrant Handle",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 846
+    },
+    {
+      "Name": "4 PORT NVR",
+      "Code": 1654,
+      "PrintName": "4 PORT NVR",
+      "PurcPrice": 0,
+      "HSNCode": "85221",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "5 PORT POE SWITCH",
+      "Code": 1655,
+      "PrintName": "5 PORT POE SWITCH",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "5 PORT SWITCH",
+      "Code": 1656,
+      "PrintName": "5 PORT SWITCH",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "EXTENSION BOX",
+      "Code": 1657,
+      "PrintName": "EXTENSION BOX",
+      "PurcPrice": 0,
+      "HSNCode": "8537",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "ESSL DOOR LOCK WITH ACCESSORIES",
+      "Code": 1659,
+      "PrintName": "ESSL DOOR LOCK WITH ACCESSORIES",
+      "PurcPrice": 0,
+      "HSNCode": "8301",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "CPPLUS  4 G CAMERA FULL HD  SMART CAMERA",
+      "Code": 1600,
+      "PrintName": "CPPLUS  4 G CAMERA FULL HD  SMART CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "RRL Fire Hose 63mmx15m IS:636",
+      "Code": 1603,
+      "PrintName": "RRL Fire Hose 63mmx15m IS:636",
+      "PurcPrice": 0,
+      "HSNCode": "5909",
+      "SalePrice": 1,
+      "MRP": 4711.09
+    },
+    {
+      "Name": "SS Pressure Gauge 100mm 0-16Kg",
+      "Code": 1604,
+      "PrintName": "SS Pressure Gauge 100mm 0-16Kg",
+      "PurcPrice": 0,
+      "HSNCode": "9026",
+      "SalePrice": 1,
+      "MRP": 809.63
+    },
+    {
+      "Name": "MOOTEK TECHNOLOGIES IP30-rated",
+      "Code": 1629,
+      "PrintName": "MOOTEK TECHNOLOGIES IP30-rated",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 10466
+    },
+    {
+      "Name": "VISTING CHARGES",
+      "Code": 1630,
+      "PrintName": "VISTING CHARGES",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 2500
+    },
+    {
+      "Name": "HI FOCUS 16 Channels 4K NVR",
+      "Code": 1633,
+      "PrintName": "HI FOCUS 16 Channels 4K NVR",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 18474.58
+    },
+    {
+      "Name": "Repair Of Dential Chair",
+      "Code": 1634,
+      "PrintName": "Repair Of Dential Chair",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 1300
+    },
+    {
+      "Name": "500 GB HARD DISK",
+      "Code": 1638,
+      "PrintName": "500 GB HARD DISK",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 2500
+    },
+    {
+      "Name": "5 Killo Watt  Invertor",
+      "Code": 1640,
+      "PrintName": "5 Killo Watt  Invertor",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 90000
+    },
+    {
+      "Name": "Provinding And Fixing Ball Valve",
+      "Code": 1623,
+      "PrintName": "Provinding And Fixing Ball Valve",
+      "PurcPrice": 0,
+      "HSNCode": "8481",
+      "SalePrice": 1,
+      "MRP": 413
+    },
+    {
+      "Name": "Provinding And Fixing Hex",
+      "Code": 1624,
+      "PrintName": "Provinding And Fixing Hex",
+      "PurcPrice": 0,
+      "HSNCode": "7307",
+      "SalePrice": 1,
+      "MRP": 141.6
+    },
+    {
+      "Name": "Provinding And Fixing MS Shocket",
+      "Code": 1625,
+      "PrintName": "Provinding And Fixing MS Shocket",
+      "PurcPrice": 0,
+      "HSNCode": "7307",
+      "SalePrice": 1,
+      "MRP": 590
+    },
+    {
+      "Name": "Providing And Fixing 4\" Bend,",
+      "Code": 1626,
+      "PrintName": "Providing And Fixing 4\" Bend,",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 2950
+    },
+    {
+      "Name": "Providing And Fixing MS Cover Pipe",
+      "Code": 1627,
+      "PrintName": "Providing And Fixing MS Cover Pipe",
+      "PurcPrice": 0,
+      "HSNCode": "7309",
+      "SalePrice": 1,
+      "MRP": 8260
+    },
+    {
+      "Name": "Welding of Pipe Leakage 1 Mm to 3 Mm",
+      "Code": 1628,
+      "PrintName": "Welding of Pipe Leakage 1 Mm to 3 Mm",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 590
+    },
+    {
+      "Name": "CP-PLUS 4MP IP CAMERA",
+      "Code": 1685,
+      "PrintName": "CP-PLUS 4MP IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3680
+    },
+    {
+      "Name": "UPS 600 VA",
+      "Code": 1686,
+      "PrintName": "UPS 600 VA",
+      "PurcPrice": 0,
+      "HSNCode": "8504",
+      "SalePrice": 1,
+      "MRP": 1815
+    },
+    {
+      "Name": "HDMI EXTENDER",
+      "Code": 1687,
+      "PrintName": "HDMI EXTENDER",
+      "PurcPrice": 0,
+      "HSNCode": "8543",
+      "SalePrice": 1,
+      "MRP": 6800
+    },
+    {
+      "Name": "USB CABLE",
+      "Code": 1688,
+      "PrintName": "USB CABLE",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 580
+    },
+    {
+      "Name": "PRAMA 4 MP IP CAMERA",
+      "Code": 1689,
+      "PrintName": "PRAMA 4 MP IP CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3635
+    },
+    {
+      "Name": "Network Switch Gigabite",
+      "Code": 1690,
+      "PrintName": "Network Switch Gigabite",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "ONLINE SOFTWARE",
+      "Code": 1662,
+      "PrintName": "ONLINE SOFTWARE",
+      "PurcPrice": 0,
+      "HSNCode": "9983",
+      "SalePrice": 1,
+      "MRP": 1500
+    },
+    {
+      "Name": "Cu Pipe",
+      "Code": 1665,
+      "PrintName": "Cu Pipe",
+      "PurcPrice": 0,
+      "HSNCode": "7411",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Repair & Maintanace of Digital Display",
+      "Code": 1692,
+      "PrintName": "Repair & Maintanace of Digital Display",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "16 CHANNEL NVR",
+      "Code": 1694,
+      "PrintName": "16 CHANNEL NVR",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 8800
+    },
+    {
+      "Name": "EPABX Exchange System",
+      "Code": 1695,
+      "PrintName": "EPABX Exchange System",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 8552
+    },
+    {
+      "Name": "CP-UNC-TC41L5C-VMD-LQ",
+      "Code": 1697,
+      "PrintName": "CP-UNC-TC41L5C-VMD-LQ",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 5677
+    },
+    {
+      "Name": "60 Killo Watt Havell Invertor (ON-Grid)",
+      "Code": 1666,
+      "PrintName": "60 Killo Watt Havell Invertor (ON-Grid)",
+      "PurcPrice": 0,
+      "HSNCode": "8054",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "DC DB BOX",
+      "Code": 1667,
+      "PrintName": "DC DB BOX",
+      "PurcPrice": 0,
+      "HSNCode": "8537",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Installation& Commisssioning",
+      "Code": 1668,
+      "PrintName": "Installation& Commisssioning",
+      "PurcPrice": 0,
+      "HSNCode": "8887",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Bill Payment",
+      "Code": 1669,
+      "PrintName": "Bill Payment",
+      "PurcPrice": 0,
+      "HSNCode": "9984",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "RIFFILLING CYLENDER",
+      "Code": 1670,
+      "PrintName": "RIFFILLING CYLENDER",
+      "PurcPrice": 0,
+      "HSNCode": "9987",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "ABC  Type Fire Extinguisher",
+      "Code": 1671,
+      "PrintName": "ABC  Type Fire Extinguisher",
+      "PurcPrice": 0,
+      "HSNCode": "8424",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "HDMI KVM LAN Extender 120mtr",
+      "Code": 1679,
+      "PrintName": "HDMI KVM LAN Extender 120mtr",
+      "PurcPrice": 0,
+      "HSNCode": "9985",
+      "SalePrice": 1,
+      "MRP": 5800
+    },
+    {
+      "Name": "WIRELESS MOUSE-HP",
+      "Code": 1680,
+      "PrintName": "WIRELESS MOUSE-HP",
+      "PurcPrice": 0,
+      "HSNCode": "8471",
+      "SalePrice": 1,
+      "MRP": 450
+    },
+    {
+      "Name": "2MP CAMERA  CP-GPC-TA24PL2C",
+      "Code": 1682,
+      "PrintName": "2MP CAMERA  CP-GPC-TA24PL2C",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1433
+    },
+    {
+      "Name": "4MP CAMERA  CP-UNC-DA41L3C-D-LQ",
+      "Code": 1683,
+      "PrintName": "4MP CAMERA  CP-UNC-DA41L3C-D-LQ",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 3700
+    },
+    {
+      "Name": "CP-PLUS 2MP HD CAMERA",
+      "Code": 1684,
+      "PrintName": "CP-PLUS 2MP HD CAMERA",
+      "PurcPrice": 0,
+      "HSNCode": "8525",
+      "SalePrice": 1,
+      "MRP": 1433
+    },
+    {
+      "Name": "TONNER FOR PRINTER",
+      "Code": 1699,
+      "PrintName": "TONNER FOR PRINTER",
+      "PurcPrice": 0,
+      "HSNCode": "8443",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "TP LINK 24 PORT GIGA NETWORK SWITCH",
+      "Code": 1700,
+      "PrintName": "TP LINK 24 PORT GIGA NETWORK SWITCH",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "I/O MODULE",
+      "Code": 1701,
+      "PrintName": "I/O MODULE",
+      "PurcPrice": 0,
+      "HSNCode": "8538",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "10 Channel Nvr 4k Hifocus",
+      "Code": 1702,
+      "PrintName": "10 Channel Nvr 4k Hifocus",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "5 Channel Nvr Hifocus",
+      "Code": 1703,
+      "PrintName": "5 Channel Nvr Hifocus",
+      "PurcPrice": 0,
+      "HSNCode": "8521",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "TP LINK 8+2 ES 210GP Managable Switch",
+      "Code": 1704,
+      "PrintName": "TP LINK 8+2 ES 210GP Managable Switch",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 0
+    },
+    {
+      "Name": "Grand Stream Ip Phone GRP2601P",
+      "Code": 1705,
+      "PrintName": "Grand Stream Ip Phone GRP2601P",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 3390
+    },
+    {
+      "Name": "Grand Stream 5 PORT POE Switch Gwn7700p",
+      "Code": 1706,
+      "PrintName": "Grand Stream 5 PORT POE Switch Gwn7700p",
+      "PurcPrice": 0,
+      "HSNCode": "8517",
+      "SalePrice": 1,
+      "MRP": 3900
+    },
+    {
+      "Name": "Cp Plus 3+1 Cable",
+      "Code": 1712,
+      "PrintName": "Cp Plus 3+1 Cable",
+      "PurcPrice": 0,
+      "HSNCode": "8544",
+      "SalePrice": 1,
+      "MRP": 1186.4
+    }
+  ],
+  "accounts": [
+    {
+      "Code": 1581,
+      "Name": "BCM SCHOOL.",
+      "PrintName": "BCM SCHOOL.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1583,
+      "Name": "M/S JASSAL CCTV CAMERA",
+      "PrintName": "M/S JASSAL CCTV CAMERA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1587,
+      "Name": "Shanmukh Electrical Works",
+      "PrintName": "Shanmukh Electrical Works",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1589,
+      "Name": "Magnus Farm House",
+      "PrintName": "Magnus Farm House",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1591,
+      "Name": "GOLDY ELECTRICAL",
+      "PrintName": "GOLDY ELECTRICAL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1592,
+      "Name": "VINOD  GUPTA",
+      "PrintName": "VINOD  GUPTA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1593,
+      "Name": "CHETALY HOUSE",
+      "PrintName": "CHETALY HOUSE",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1594,
+      "Name": "ELETRICIAN   LDH",
+      "PrintName": "ELETRICIAN   LDH",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1596,
+      "Name": "BITTU PAJI FOOD POINT",
+      "PrintName": "BITTU PAJI FOOD POINT",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1598,
+      "Name": "GODREJ AGROTECH",
+      "PrintName": "GODREJ AGROTECH",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1102,
+      "Name": "Advertisement & Publicity",
+      "PrintName": "Advertisement & Publicity",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1103,
+      "Name": "Bank Charges",
+      "PrintName": "Bank Charges",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1104,
+      "Name": "Bad Debts Written Off",
+      "PrintName": "Bad Debts Written Off",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1105,
+      "Name": "Books & Periodicals",
+      "PrintName": "Books & Periodicals",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1106,
+      "Name": "Busy Infotech Pvt. Ltd.",
+      "PrintName": "Busy Infotech Pvt. Ltd.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1107,
+      "Name": "Capital Equipments",
+      "PrintName": "Capital Equipments",
+      "ParentGrp": 104
+    },
+    {
+      "Code": 1108,
+      "Name": "Charity & Donations",
+      "PrintName": "Charity & Donations",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1109,
+      "Name": "Commission on Sales",
+      "PrintName": "Commission on Sales",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1110,
+      "Name": "Computers",
+      "PrintName": "Computers",
+      "ParentGrp": 104
+    },
+    {
+      "Code": 1111,
+      "Name": "Conveyance Expenses",
+      "PrintName": "Conveyance Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1112,
+      "Name": "Customer Entertainment Expenses",
+      "PrintName": "Customer Entertainment Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1113,
+      "Name": "Depreciation A/c",
+      "PrintName": "Depreciation A/c",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1114,
+      "Name": "Earnest Money",
+      "PrintName": "Earnest Money",
+      "ParentGrp": 113
+    },
+    {
+      "Code": 1115,
+      "Name": "Freight & Forwarding Charges",
+      "PrintName": "Freight & Forwarding Charges",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1116,
+      "Name": "Furniture & Fixture",
+      "PrintName": "Furniture & Fixture",
+      "ParentGrp": 104
+    },
+    {
+      "Code": 1117,
+      "Name": "Legal Expenses",
+      "PrintName": "Legal Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1118,
+      "Name": "Miscellaneous Expenses",
+      "PrintName": "Miscellaneous Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1125,
+      "Name": "Rounded Off",
+      "PrintName": "Rounded Off",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1126,
+      "Name": "Salary",
+      "PrintName": "Salary",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1127,
+      "Name": "Salary & Bonus Payable",
+      "PrintName": "Salary & Bonus Payable",
+      "ParentGrp": 119
+    },
+    {
+      "Code": 1128,
+      "Name": "Sales Promotion Expenses",
+      "PrintName": "Sales Promotion Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1129,
+      "Name": "Staff Welfare Expenses",
+      "PrintName": "Staff Welfare Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1130,
+      "Name": "Telephone Expenses",
+      "PrintName": "Telephone Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1131,
+      "Name": "Travelling Expenses",
+      "PrintName": "Travelling Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1132,
+      "Name": "Water & Electricity Expenses",
+      "PrintName": "Water & Electricity Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1133,
+      "Name": "Service Charges Receipts",
+      "PrintName": "Service Charges Receipts",
+      "ParentGrp": 127
+    },
+    {
+      "Code": 1134,
+      "Name": "Service Charges Paid",
+      "PrintName": "Service Charges Paid",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1135,
+      "Name": "SGST Input",
+      "PrintName": "SGST Input",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1136,
+      "Name": "CGST Input",
+      "PrintName": "CGST Input",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1137,
+      "Name": "IGST Input",
+      "PrintName": "IGST Input",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1138,
+      "Name": "Cess on GST Input",
+      "PrintName": "Cess on GST Input",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1139,
+      "Name": "Add. Cess on GST Input",
+      "PrintName": "Add. Cess on GST Input",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1140,
+      "Name": "SGST Output",
+      "PrintName": "SGST Output",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1141,
+      "Name": "CGST Output",
+      "PrintName": "CGST Output",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1142,
+      "Name": "IGST Output",
+      "PrintName": "IGST Output",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1143,
+      "Name": "Cess on GST Output",
+      "PrintName": "Cess on GST Output",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1144,
+      "Name": "Add. Cess on GST Output",
+      "PrintName": "Add. Cess on GST Output",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1145,
+      "Name": "SGST Output (RCM)",
+      "PrintName": "SGST Output (RCM)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1146,
+      "Name": "CGST Output (RCM)",
+      "PrintName": "CGST Output (RCM)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1147,
+      "Name": "IGST Output (RCM)",
+      "PrintName": "IGST Output (RCM)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1148,
+      "Name": "Cess Output (RCM)",
+      "PrintName": "Cess Output (RCM)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1149,
+      "Name": "SGST Input Available (RCM)",
+      "PrintName": "SGST Input Available (RCM)",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1150,
+      "Name": "CGST Input Available (RCM)",
+      "PrintName": "CGST Input Available (RCM)",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1151,
+      "Name": "IGST Input Available (RCM)",
+      "PrintName": "IGST Input Available (RCM)",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1152,
+      "Name": "Cess Input Available (RCM)",
+      "PrintName": "Cess Input Available (RCM)",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1153,
+      "Name": "SGST Adjustable Agnst. Advance",
+      "PrintName": "SGST Adjustable Agnst. Advance",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1154,
+      "Name": "CGST Adjustable Agnst. Advance",
+      "PrintName": "CGST Adjustable Agnst. Advance",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1155,
+      "Name": "IGST Adjustable Agnst. Advance",
+      "PrintName": "IGST Adjustable Agnst. Advance",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1156,
+      "Name": "Cess Adjustable Agnst. Advance",
+      "PrintName": "Cess Adjustable Agnst. Advance",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1157,
+      "Name": "Add. Cess Adjustable Agnst. Advance",
+      "PrintName": "Add. Cess Adjustable Agnst. Advance",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1158,
+      "Name": "IGST Refundable Agnst. Export / SEZ Unit",
+      "PrintName": "IGST Refundable Agnst. Export / SEZ Unit",
+      "ParentGrp": 102
+    },
+    {
+      "Code": 1159,
+      "Name": "TCS (IGST)",
+      "PrintName": "TCS (IGST)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1160,
+      "Name": "TCS (CGST)",
+      "PrintName": "TCS (CGST)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1161,
+      "Name": "TCS (SGST)",
+      "PrintName": "TCS (SGST)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1162,
+      "Name": "TDS (IGST)",
+      "PrintName": "TDS (IGST)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1163,
+      "Name": "TDS (CGST)",
+      "PrintName": "TDS (CGST)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1164,
+      "Name": "TDS (SGST)",
+      "PrintName": "TDS (SGST)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1165,
+      "Name": "TDS (Commission or Brokerage)",
+      "PrintName": "TDS (Commission or Brokerage)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1166,
+      "Name": "TDS (Contracts to Individuals/HUF)",
+      "PrintName": "TDS (Contracts to Individuals/HUF)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1119,
+      "Name": "Office Equipments",
+      "PrintName": "Office Equipments",
+      "ParentGrp": 104
+    },
+    {
+      "Code": 1120,
+      "Name": "Office Maintenance Expenses",
+      "PrintName": "Office Maintenance Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1121,
+      "Name": "Office Rent",
+      "PrintName": "Office Rent",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1122,
+      "Name": "Plant & Machinery",
+      "PrintName": "Plant & Machinery",
+      "ParentGrp": 104
+    },
+    {
+      "Code": 1123,
+      "Name": "Postal Expenses",
+      "PrintName": "Postal Expenses",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1124,
+      "Name": "Printing & Stationery",
+      "PrintName": "Printing & Stationery",
+      "ParentGrp": 125
+    },
+    {
+      "Code": 1,
+      "Name": "Cash",
+      "PrintName": "Cash",
+      "ParentGrp": 111
+    },
+    {
+      "Code": 2,
+      "Name": "Profit & Loss",
+      "PrintName": "Profit & Loss",
+      "ParentGrp": 108
+    },
+    {
+      "Code": 3,
+      "Name": "Stock",
+      "PrintName": "Stock",
+      "ParentGrp": 115
+    },
+    {
+      "Code": 4,
+      "Name": "Sales",
+      "PrintName": "Sales",
+      "ParentGrp": 123
+    },
+    {
+      "Code": 5,
+      "Name": "Purchase",
+      "PrintName": "Purchase",
+      "ParentGrp": 122
+    },
+    {
+      "Code": 1167,
+      "Name": "TDS (Contracts to Others)",
+      "PrintName": "TDS (Contracts to Others)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1168,
+      "Name": "TDS (Contracts to Transporter)",
+      "PrintName": "TDS (Contracts to Transporter)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1169,
+      "Name": "TDS (Professionals Services)",
+      "PrintName": "TDS (Professionals Services)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1170,
+      "Name": "TDS (Interest from a Banking Co)",
+      "PrintName": "TDS (Interest from a Banking Co)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1171,
+      "Name": "TDS (Interest from a NonBanking Co)",
+      "PrintName": "TDS (Interest from a NonBanking Co)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1172,
+      "Name": "TDS (Rent of Land)",
+      "PrintName": "TDS (Rent of Land)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1173,
+      "Name": "TDS (Rent of Plant & Machinery)",
+      "PrintName": "TDS (Rent of Plant & Machinery)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1174,
+      "Name": "Edu. Cess on TDS",
+      "PrintName": "Edu. Cess on TDS",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1175,
+      "Name": "SHE Cess on TDS",
+      "PrintName": "SHE Cess on TDS",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1176,
+      "Name": "TDS (Salary)",
+      "PrintName": "TDS (Salary)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1177,
+      "Name": "TCS (Tax Collected at Source)",
+      "PrintName": "TCS (Tax Collected at Source)",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1178,
+      "Name": "TDS on Pymt./Purc. of Goods",
+      "PrintName": "TDS on Pymt./Purc. of Goods",
+      "ParentGrp": 118
+    },
+    {
+      "Code": 1422,
+      "Name": "M/S SOBHAGIA SALE PVT LTD",
+      "PrintName": "M/S SOBHAGIA SALE PVT LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1423,
+      "Name": "VERKA MILK PLANT",
+      "PrintName": "VERKA MILK PLANT",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1427,
+      "Name": "M/S VERKA MILK PLANT",
+      "PrintName": "M/S VERKA MILK PLANT",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1279,
+      "Name": "LALLY MOTAR PVT LTD",
+      "PrintName": "LALLY MOTAR PVT LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1280,
+      "Name": "SHIVA TEXFABS LTD",
+      "PrintName": "SHIVA TEXFABS LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1299,
+      "Name": "The Commandant",
+      "PrintName": "The Commandant",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1305,
+      "Name": "Ggn Khalsa College",
+      "PrintName": "Ggn Khalsa College",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1313,
+      "Name": "SOBHAGIA SALES PVT LTD",
+      "PrintName": "SOBHAGIA SALES PVT LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1315,
+      "Name": "NRV MALWA TEXTIES PVT LTD",
+      "PrintName": "NRV MALWA TEXTIES PVT LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1329,
+      "Name": "RAGHUBIR FABRICS",
+      "PrintName": "RAGHUBIR FABRICS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1342,
+      "Name": "CENTEX INTERNATIONAL PVT. LTD.",
+      "PrintName": "CENTEX INTERNATIONAL PVT. LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1344,
+      "Name": "A.V.I. INTERNATIONAL",
+      "PrintName": "A.V.I. INTERNATIONAL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1347,
+      "Name": "S.S.P COMPUTERS",
+      "PrintName": "S.S.P COMPUTERS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1348,
+      "Name": "GAIL (INDIA) LTD",
+      "PrintName": "GAIL (INDIA) LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1354,
+      "Name": "ISHAN INFOCOM",
+      "PrintName": "ISHAN INFOCOM",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1364,
+      "Name": "SOBHAGIA SALES PVT LTD.",
+      "PrintName": "SOBHAGIA SALES PVT LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1366,
+      "Name": "DEVEKI JAIN MEMORIAL COLLEGE FOR WOMEN",
+      "PrintName": "DEVEKI JAIN MEMORIAL COLLEGE FOR WOMEN",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1368,
+      "Name": "DAVINDER SANDU IMPEX PVT  LTD",
+      "PrintName": "DAVINDER SANDU IMPEX PVT  LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1369,
+      "Name": "OSWAL FINISHING MILLS",
+      "PrintName": "OSWAL FINISHING MILLS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1370,
+      "Name": "INDIANA ACIDS & CHEMICALS PVT LTD",
+      "PrintName": "INDIANA ACIDS & CHEMICALS PVT LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1371,
+      "Name": "DAVINDER SANDHU IMPEX P LTD",
+      "PrintName": "DAVINDER SANDHU IMPEX P LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1382,
+      "Name": "SOBHAGIA SALES",
+      "PrintName": "SOBHAGIA SALES",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1385,
+      "Name": "NORTH INDIA OXYGEN COMPANY",
+      "PrintName": "NORTH INDIA OXYGEN COMPANY",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1386,
+      "Name": "CENTEX FABRICS EXPORT UNIT",
+      "PrintName": "CENTEX FABRICS EXPORT UNIT",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1387,
+      "Name": "PRECISION PYRAMID PRIVATE LIMITED",
+      "PrintName": "PRECISION PYRAMID PRIVATE LIMITED",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1390,
+      "Name": "NEVADA HOUSING LLP",
+      "PrintName": "NEVADA HOUSING LLP",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1395,
+      "Name": "KAIZEN CPAS PLUS ADVISORS P.LTD.",
+      "PrintName": "KAIZEN CPAS PLUS ADVISORS P.LTD.",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1407,
+      "Name": "FAHRENHEIT CLOTHING (INDIA) PVT LTD.",
+      "PrintName": "FAHRENHEIT CLOTHING (INDIA) PVT LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1413,
+      "Name": "INDTECH APPARELS PVT.LTD.",
+      "PrintName": "INDTECH APPARELS PVT.LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1414,
+      "Name": "SUVIDHI TEXTILES PVT. LTD",
+      "PrintName": "SUVIDHI TEXTILES PVT. LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1433,
+      "Name": "VK THAPAR HOSIERY",
+      "PrintName": "VK THAPAR HOSIERY",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1435,
+      "Name": "SOBHAGIA SALES PVT LTD CLASSIC UNIT",
+      "PrintName": "SOBHAGIA SALES PVT LTD CLASSIC UNIT",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1443,
+      "Name": "A.K.S BUILD SYSTEM",
+      "PrintName": "A.K.S BUILD SYSTEM",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1446,
+      "Name": "GURU NANAK DEV ENGG. COLLEGE",
+      "PrintName": "GURU NANAK DEV ENGG. COLLEGE",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1449,
+      "Name": "M/S SOBHABIA SALE PVT. LTD.",
+      "PrintName": "M/S SOBHABIA SALE PVT. LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1455,
+      "Name": "B.C.M SCHOOL",
+      "PrintName": "B.C.M SCHOOL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1457,
+      "Name": "PADMA BHAWAM ENGINEERS PRIVATE LIMITED",
+      "PrintName": "PADMA BHAWAM ENGINEERS PRIVATE LIMITED",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1458,
+      "Name": "KARNA INTERNATIONAL",
+      "PrintName": "KARNA INTERNATIONAL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1459,
+      "Name": "M/S OSWAL FINISHING MILLS",
+      "PrintName": "M/S OSWAL FINISHING MILLS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1460,
+      "Name": "BCM SCHOOL",
+      "PrintName": "BCM SCHOOL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1461,
+      "Name": "RAVI INDUSTRIES",
+      "PrintName": "RAVI INDUSTRIES",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1463,
+      "Name": "CEIGALL INDIA LIMITED",
+      "PrintName": "CEIGALL INDIA LIMITED",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1466,
+      "Name": "WARRIER INDIA",
+      "PrintName": "WARRIER INDIA",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1467,
+      "Name": "I",
+      "PrintName": "I",
+      "ParentGrp": 122
+    },
+    {
+      "Code": 1468,
+      "Name": "MAGESTIC DIOGNOSIS  CENTER",
+      "PrintName": "MAGESTIC DIOGNOSIS  CENTER",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1469,
+      "Name": "HOMELAND SERVICES",
+      "PrintName": "HOMELAND SERVICES",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1470,
+      "Name": "SOBHAGIA SALES P.LTD.",
+      "PrintName": "SOBHAGIA SALES P.LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1471,
+      "Name": "ECHS POLYCLINIC SURANUSSI",
+      "PrintName": "ECHS POLYCLINIC SURANUSSI",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1478,
+      "Name": "TUREL SALES CORPORATION",
+      "PrintName": "TUREL SALES CORPORATION",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1484,
+      "Name": "DALJIT SINGH VIRK",
+      "PrintName": "DALJIT SINGH VIRK",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1485,
+      "Name": "SOBHAGIA SALES P.LTD",
+      "PrintName": "SOBHAGIA SALES P.LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1486,
+      "Name": "SOBHAGIA SALES  P LTD",
+      "PrintName": "SOBHAGIA SALES  P LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1487,
+      "Name": "SAMUNDAR FABRIC P.LTD.",
+      "PrintName": "SAMUNDAR FABRIC P.LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1489,
+      "Name": "PUNJAB STATE TRANSMISSION CORP. LTD.",
+      "PrintName": "PUNJAB STATE TRANSMISSION CORP. LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1490,
+      "Name": "Prozo Integrated Logistics Private Ltd.",
+      "PrintName": "Prozo Integrated Logistics Private Ltd.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1491,
+      "Name": "SHANSHAH INDUSTRIES",
+      "PrintName": "SHANSHAH INDUSTRIES",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1502,
+      "Name": "VIMAL CHHABRA RESIDANCE",
+      "PrintName": "VIMAL CHHABRA RESIDANCE",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1503,
+      "Name": "Ministry of Defence",
+      "PrintName": "Ministry of Defence",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1506,
+      "Name": "THE COMMANDANT.",
+      "PrintName": "THE COMMANDANT.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1513,
+      "Name": "NEW VISION BOX FACTORY",
+      "PrintName": "NEW VISION BOX FACTORY",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1514,
+      "Name": "NEW VISION  BOX FACTORY",
+      "PrintName": "NEW VISION  BOX FACTORY",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1515,
+      "Name": "NEW VISION BOX FACTORY.",
+      "PrintName": "NEW VISION BOX FACTORY.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1516,
+      "Name": "SHIVA TEXFABS LTD.",
+      "PrintName": "SHIVA TEXFABS LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1518,
+      "Name": "17 FAD ARMY CAMP",
+      "PrintName": "17 FAD ARMY CAMP",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1520,
+      "Name": "LONGWALIA YARNS LTD",
+      "PrintName": "LONGWALIA YARNS LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1521,
+      "Name": "ASHOKA KHARAR - LUDHIANA ROAD LIMITED",
+      "PrintName": "ASHOKA KHARAR - LUDHIANA ROAD LIMITED",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1523,
+      "Name": "GODREJ AGROTECH LTD",
+      "PrintName": "GODREJ AGROTECH LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1529,
+      "Name": "CEIGALL INDIA LTD",
+      "PrintName": "CEIGALL INDIA LTD",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1532,
+      "Name": "Gurbachan Singh Constructions Pvt Ltd",
+      "PrintName": "Gurbachan Singh Constructions Pvt Ltd",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1539,
+      "Name": "DELMONT FOOD PLAZA",
+      "PrintName": "DELMONT FOOD PLAZA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1540,
+      "Name": "PRACHODANASYRO MALABAR MISSION ANIMATION",
+      "PrintName": "PRACHODANA SYRO MALABAR MISSION ANIMATION CENTRE",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1560,
+      "Name": "PUNJAB NATIONAL BANK 4677",
+      "PrintName": "PUNJAB NATIONAL BANK 4677",
+      "ParentGrp": 112
+    },
+    {
+      "Code": 1561,
+      "Name": "INDIAN OVERSEES BANK 0367",
+      "PrintName": "INDIAN OVERSEES BANK 0367",
+      "ParentGrp": 112
+    },
+    {
+      "Code": 1571,
+      "Name": "Premier Computers",
+      "PrintName": "Premier Computers",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1673,
+      "Name": "IQWAL SINGH",
+      "PrintName": "IQWAL SINGH",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1674,
+      "Name": "Vigour Mobile India P.LTD.",
+      "PrintName": "Vigour Mobile India P.LTD.",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1676,
+      "Name": "MONTU SHALLU KNITWEARS",
+      "PrintName": "MONTU SHALLU KNITWEARS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1643,
+      "Name": "BALVIR SINGH   JAGRAON",
+      "PrintName": "BALVIR SINGH   JAGRAON",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1646,
+      "Name": "ANKUSH  JAGROUN",
+      "PrintName": "ANKUSH  JAGROUN",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1658,
+      "Name": "AYUSHI ENTERPRISES",
+      "PrintName": "AYUSHI ENTERPRISES",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1599,
+      "Name": "BCM SCHOOL  SASTRI NAGAR",
+      "PrintName": "BCM SCHOOL  SASTRI NAGAR",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1601,
+      "Name": "AMARJEET SINGH KUKREJA   ( HUF )",
+      "PrintName": "AMARJEET SINGH KUKREJA   ( HUF )",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1602,
+      "Name": "SAINIK PUBLIC SECUIRITYSERVICE",
+      "PrintName": "SAINIK PUBLIC SECUIRITYSERVICE",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1631,
+      "Name": "GUARANTEED ENGG KANAL VIEW LDH",
+      "PrintName": "GUARANTEED ENGG KANAL VIEW LDH",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1632,
+      "Name": "HARJINDER SINGH  LUDHIANA",
+      "PrintName": "HARJINDER SINGH  LUDHIANA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1635,
+      "Name": "4 MP CPPLUS IP CAMERA",
+      "PrintName": "4 MP CPPLUS IP CAMERA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1636,
+      "Name": "G G SECUIRITY SYSTEM  LUDHIANA",
+      "PrintName": "G G SECUIRITY SYSTEM  LUDHIANA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1637,
+      "Name": "SHAM SUNDAR LUDHIANA",
+      "PrintName": "SHAM SUNDAR LUDHIANA",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1639,
+      "Name": "SARBJIT BHULLAR",
+      "PrintName": "SARBJIT BHULLAR",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1691,
+      "Name": "GOUTAM INTERNATIONAL",
+      "PrintName": "GOUTAM INTERNATIONAL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1660,
+      "Name": "KAIZEN CPAS PLUS ADVISORS PRIVATE LIMITE",
+      "PrintName": "KAIZEN CPAS PLUS ADVISORS PRIVATE LIMITE",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1661,
+      "Name": "KAPOOR SIR NAHAR",
+      "PrintName": "KAPOOR SIR NAHAR",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1663,
+      "Name": "SN STEEL",
+      "PrintName": "SN STEEL",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1664,
+      "Name": "NAKUL BHARTI",
+      "PrintName": "NAKUL BHARTI",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1693,
+      "Name": "RV IMPEX",
+      "PrintName": "RV IMPEX",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1696,
+      "Name": "2026-08-31 18:25:23,850 - INFO - Service",
+      "PrintName": "2026-08-31 18:25:23,850 - INFO - Service",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1681,
+      "Name": "Baba Balak Mandir Bhumpal",
+      "PrintName": "Baba Balak Mandir Bhumpal",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1698,
+      "Name": "TARA CHAND WALAITI RAM ( INDIA )",
+      "PrintName": "TARA CHAND WALAITI RAM ( INDIA )",
+      "ParentGrp": 116
+    },
+    {
+      "Code": 1707,
+      "Name": "EMSON PROCESS INDS",
+      "PrintName": "EMSON PROCESS INDS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1708,
+      "Name": "SANKESHWAR INDUSTRIES",
+      "PrintName": "SANKESHWAR INDUSTRIES",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1709,
+      "Name": "JAIN BROTHERS",
+      "PrintName": "JAIN BROTHERS",
+      "ParentGrp": 117
+    },
+    {
+      "Code": 1710,
+      "Name": "Cheque",
+      "PrintName": "Cheque",
+      "ParentGrp": 112
+    },
+    {
+      "Code": 1711,
+      "Name": "Aryan Automation Inc",
+      "PrintName": "Aryan Automation Inc",
+      "ParentGrp": 117
+    }
+  ]
+}

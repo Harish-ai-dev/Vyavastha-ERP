@@ -1,0 +1,6 @@
+# Vyavastha / Nomo ERP — Trimmed Infrastructure Services
+# Includes: Supabase Auth (ES256 GoTrue) and Kong Gateway.
+# Studio available on demand: `docker compose --profile studio up`
+
+include:
+  - path: ./supabase/docker-compose.yml

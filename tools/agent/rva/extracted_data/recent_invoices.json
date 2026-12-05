@@ -1,0 +1,202 @@
+[
+  {
+    "VchCode": 134,
+    "TaxableAmt": 12711.86,
+    "Date": "10/15/2026 00:00:00",
+    "PartyCode": 1516,
+    "VchNo": "78",
+    "TotalAmt": 15000
+  },
+  {
+    "VchCode": 133,
+    "TaxableAmt": 465514,
+    "Date": "10/15/2026 00:00:00",
+    "PartyCode": 1587,
+    "VchNo": "77",
+    "TotalAmt": 549307
+  },
+  {
+    "VchCode": 132,
+    "TaxableAmt": 75250,
+    "Date": "10/13/2026 00:00:00",
+    "PartyCode": 1489,
+    "VchNo": "76",
+    "TotalAmt": 88795
+  },
+  {
+    "VchCode": 125,
+    "TaxableAmt": 49577,
+    "Date": "10/09/2026 00:00:00",
+    "PartyCode": 1344,
+    "VchNo": "75",
+    "TotalAmt": 58501
+  },
+  {
+    "VchCode": 124,
+    "TaxableAmt": 3700,
+    "Date": "09/30/2026 00:00:00",
+    "PartyCode": 1457,
+    "VchNo": "74",
+    "TotalAmt": 4366
+  },
+  {
+    "VchCode": 123,
+    "TaxableAmt": 21460,
+    "Date": "09/29/2026 00:00:00",
+    "PartyCode": 1521,
+    "VchNo": "73",
+    "TotalAmt": 25323
+  },
+  {
+    "VchCode": 122,
+    "TaxableAmt": 7140,
+    "Date": "09/25/2026 00:00:00",
+    "PartyCode": 1344,
+    "VchNo": "72",
+    "TotalAmt": 8425
+  },
+  {
+    "VchCode": 121,
+    "TaxableAmt": 14000,
+    "Date": "09/24/2026 00:00:00",
+    "PartyCode": 1342,
+    "VchNo": "71",
+    "TotalAmt": 16520
+  },
+  {
+    "VchCode": 120,
+    "TaxableAmt": 2550,
+    "Date": "09/23/2026 00:00:00",
+    "PartyCode": 1708,
+    "VchNo": "70",
+    "TotalAmt": 3009
+  },
+  {
+    "VchCode": 119,
+    "TaxableAmt": 1300,
+    "Date": "09/23/2026 00:00:00",
+    "PartyCode": 1457,
+    "VchNo": "69",
+    "TotalAmt": 1534
+  },
+  {
+    "VchCode": 118,
+    "TaxableAmt": 5000,
+    "Date": "09/23/2026 00:00:00",
+    "PartyCode": 1707,
+    "VchNo": "68",
+    "TotalAmt": 5900
+  },
+  {
+    "VchCode": 115,
+    "TaxableAmt": 500,
+    "Date": "09/22/2026 00:00:00",
+    "PartyCode": 1390,
+    "VchNo": "67",
+    "TotalAmt": 590
+  },
+  {
+    "VchCode": 114,
+    "TaxableAmt": 29500,
+    "Date": "09/17/2026 00:00:00",
+    "PartyCode": 1342,
+    "VchNo": "66",
+    "TotalAmt": 34810
+  },
+  {
+    "VchCode": 113,
+    "TaxableAmt": 5000,
+    "Date": "09/10/2026 00:00:00",
+    "PartyCode": 1342,
+    "VchNo": "65",
+    "TotalAmt": 5900
+  },
+  {
+    "VchCode": 112,
+    "TaxableAmt": 58656.85,
+    "Date": "09/07/2026 00:00:00",
+    "PartyCode": 1446,
+    "VchNo": "64",
+    "TotalAmt": 69215
+  },
+  {
+    "VchCode": 111,
+    "TaxableAmt": 14123,
+    "Date": "09/07/2026 00:00:00",
+    "PartyCode": 1390,
+    "VchNo": "63",
+    "TotalAmt": 16665
+  },
+  {
+    "VchCode": 110,
+    "TaxableAmt": 550,
+    "Date": "09/07/2026 00:00:00",
+    "PartyCode": 1305,
+    "VchNo": "62",
+    "TotalAmt": 550
+  },
+  {
+    "VchCode": 109,
+    "TaxableAmt": 6254,
+    "Date": "09/01/2026 00:00:00",
+    "PartyCode": 1390,
+    "VchNo": "61",
+    "TotalAmt": 7380
+  },
+  {
+    "VchCode": 108,
+    "TaxableAmt": 10500,
+    "Date": "09/01/2026 00:00:00",
+    "PartyCode": 1342,
+    "VchNo": "60",
+    "TotalAmt": 12390
+  },
+  {
+    "VchCode": 107,
+    "TaxableAmt": 8043,
+    "Date": "09/01/2026 00:00:00",
+    "PartyCode": 1698,
+    "VchNo": "59",
+    "TotalAmt": 9491
+  },
+  {
+    "VchCode": 106,
+    "TaxableAmt": 5678,
+    "Date": "08/31/2026 00:00:00",
+    "PartyCode": 1587,
+    "VchNo": "58",
+    "TotalAmt": 6700
+  },
+  {
+    "VchCode": 105,
+    "TaxableAmt": 92400,
+    "Date": "08/31/2026 00:00:00",
+    "PartyCode": 1693,
+    "VchNo": "57",
+    "TotalAmt": 109032
+  },
+  {
+    "VchCode": 104,
+    "TaxableAmt": 2542.37,
+    "Date": "08/27/2026 00:00:00",
+    "PartyCode": 1518,
+    "VchNo": "56",
+    "TotalAmt": 3000
+  },
+  {
+    "VchCode": 103,
+    "TaxableAmt": 5000,
+    "Date": "08/11/2026 00:00:00",
+    "PartyCode": 1460,
+    "VchNo": "55",
+    "TotalAmt": 5900
+  },
+  {
+    "VchCode": 102,
+    "TaxableAmt": 4600,
+    "Date": "08/08/2026 00:00:00",
+    "PartyCode": 1691,
+    "VchNo": "54",
+    "TotalAmt": 5428
+  }
+]

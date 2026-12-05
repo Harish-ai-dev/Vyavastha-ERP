@@ -1,0 +1,373 @@
+{
+  "communities": {
+    "0": [
+      "datetime",
+      "proposal_adapter",
+      "proposal_adapter_context_to_proposal",
+      "proposal_adapter_py_any",
+      "proposal_adapter_rationale_1",
+      "proposal_adapter_rationale_16",
+      "proposal_defaults",
+      "proposal_defaults_build_globex_amc_sample",
+      "proposal_defaults_clean_banned_phrases",
+      "proposal_defaults_get_default_sections",
+      "proposal_defaults_rationale_1",
+      "proposal_defaults_rationale_19",
+      "proposal_defaults_rationale_302",
+      "proposal_defaults_rationale_326",
+      "proposal_model",
+      "proposal_model_companycompliance",
+      "proposal_model_paymentmilestone",
+      "proposal_model_proposalitem",
+      "proposal_model_proposalitem_tax_amount",
+      "proposal_model_proposalitem_taxable_value",
+      "proposal_model_proposalitem_total_value",
+      "proposal_model_proposalphase",
+      "proposal_model_proposalsection",
+      "proposal_model_proposaltermgroup",
+      "proposal_model_py_basemodel",
+      "proposal_model_rationale_1",
+      "proposal_model_rationale_13",
+      "proposal_model_rationale_42",
+      "proposal_model_rationale_51",
+      "proposal_model_rationale_57",
+      "proposal_model_rationale_65",
+      "proposal_model_rationale_74",
+      "proposal_model_rationale_85",
+      "proposal_model_signatory",
+      "re",
+      "typing"
+    ],
+    "1": [
+      "dataclasses",
+      "domains_quotations_services_quotation_templates",
+      "html",
+      "pathlib",
+      "proposal_engine",
+      "proposal_engine_rationale_1",
+      "proposal_themes",
+      "proposal_themes_rationale_1",
+      "proposal_themes_themecolors",
+      "quotation_engine",
+      "quotation_templates_nexa_template",
+      "quotation_templates_nexa_template_rationale_1",
+      "quotation_templates_vedavakya_template",
+      "quotation_templates_vedavakya_template_rationale_1",
+      "quotation_templates_vyavastha_template",
+      "quotation_templates_vyavastha_template_rationale_1",
+      "reportlab_lib",
+      "reportlab_lib_colors",
+      "reportlab_lib_enums",
+      "reportlab_lib_pagesizes",
+      "reportlab_lib_styles",
+      "reportlab_lib_units",
+      "reportlab_pdfbase",
+      "reportlab_pdfbase_pdfmetrics",
+      "reportlab_pdfbase_ttfonts",
+      "reportlab_pdfgen",
+      "reportlab_platypus",
+      "services_calculation",
+      "sys"
+    ],
+    "2": [
+      "proposal_engine_proposalbookletbuilder",
+      "proposal_engine_proposalbookletbuilder_build_commercial_boq_and_summary",
+      "proposal_engine_proposalbookletbuilder_build_cover_page",
+      "proposal_engine_proposalbookletbuilder_build_executive_summary_page",
+      "proposal_engine_proposalbookletbuilder_build_scope_and_timeline_page",
+      "proposal_engine_proposalbookletbuilder_build_solution_spec_cards",
+      "proposal_engine_proposalbookletbuilder_build_terms_payment_and_signatures",
+      "proposal_engine_proposalbookletbuilder_esc",
+      "proposal_engine_proposalbookletbuilder_init",
+      "proposal_engine_proposaldocumentengine_assemble_story",
+      "proposal_engine_proposalimagehelper",
+      "proposal_engine_proposalimagehelper_create_image_flowable",
+      "proposal_engine_proposalimagehelper_create_spec_fallback_badge",
+      "proposal_engine_proposalimagehelper_resolve_image_path",
+      "proposal_engine_py_any",
+      "proposal_engine_py_flowable",
+      "proposal_engine_py_rlimage",
+      "proposal_engine_rationale_147",
+      "proposal_engine_rationale_187",
+      "proposal_engine_rationale_214",
+      "proposal_engine_rationale_503",
+      "proposal_themes_proposaltheme",
+      "proposal_themes_proposaltheme_init",
+      "proposal_themes_proposaltheme_init_styles",
+      "proposal_themes_rationale_70"
+    ],
+    "3": [
+      "quotation_templates_nexa_template_nexadocumentengine_assemble_story",
+      "quotation_templates_nexa_template_nexaimagehelper",
+      "quotation_templates_nexa_template_nexaimagehelper_create_image_flowable",
+      "quotation_templates_nexa_template_nexaimagehelper_create_schematic_badge",
+      "quotation_templates_nexa_template_nexaimagehelper_resolve_image_path",
+      "quotation_templates_nexa_template_nexasectionbuilder",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_bank_remittance_block",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_commercial_boq_page",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_commercial_terms_block",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_cover_page",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_hallmark_footer",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_salutation_scope_block",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_signoff_block",
+      "quotation_templates_nexa_template_nexasectionbuilder_build_visual_showcase_page",
+      "quotation_templates_nexa_template_nexasectionbuilder_escape",
+      "quotation_templates_nexa_template_nexasectionbuilder_format_date",
+      "quotation_templates_nexa_template_nexasectionbuilder_format_html",
+      "quotation_templates_nexa_template_py_any",
+      "quotation_templates_nexa_template_py_flowable",
+      "quotation_templates_nexa_template_py_rlimage",
+      "quotation_templates_nexa_template_rationale_1118",
+      "quotation_templates_nexa_template_rationale_213",
+      "quotation_templates_nexa_template_rationale_256",
+      "quotation_templates_nexa_template_rationale_383",
+      "quotation_templates_nexa_template_rationale_618"
+    ],
+    "4": [
+      "quotation_engine_generate_pdf",
+      "quotation_engine_py_path",
+      "quotation_engine_rationale_5",
+      "quotation_templates_init",
+      "quotation_templates_init_generate_proposal_from_context",
+      "quotation_templates_init_get_template_engine",
+      "quotation_templates_init_py_any",
+      "quotation_templates_init_py_path",
+      "quotation_templates_init_rationale_1",
+      "quotation_templates_init_rationale_16",
+      "quotation_templates_vedavakya_template_fmt_date",
+      "quotation_templates_vedavakya_template_generate_pdf",
+      "quotation_templates_vedavakya_template_generate_pdf_build_pdf_attempt",
+      "quotation_templates_vedavakya_template_generate_pdf_build_pdf_attempt_draw_page_footer",
+      "quotation_templates_vedavakya_template_hex",
+      "quotation_templates_vedavakya_template_py_path",
+      "quotation_templates_vedavakya_template_rationale_115",
+      "quotation_templates_vedavakya_template_rationale_98",
+      "quotation_templates_vyavastha_template_generate_pdf",
+      "quotation_templates_vyavastha_template_py_path"
+    ],
+    "5": [
+      "quotation_templates_nexa_template_generate_pdf",
+      "quotation_templates_nexa_template_nexadocumentengine",
+      "quotation_templates_nexa_template_nexadocumentengine_build",
+      "quotation_templates_nexa_template_nexadocumentengine_build_canvas_maker",
+      "quotation_templates_nexa_template_nexadocumentengine_init",
+      "quotation_templates_nexa_template_nexadocumentengine_resolve_output_path",
+      "quotation_templates_nexa_template_nexapalette",
+      "quotation_templates_nexa_template_nexapalette_default",
+      "quotation_templates_nexa_template_nexapalette_init",
+      "quotation_templates_nexa_template_nexasectionbuilder_init",
+      "quotation_templates_nexa_template_nexastyleregistry",
+      "quotation_templates_nexa_template_nexastyleregistry_init",
+      "quotation_templates_nexa_template_nexastyleregistry_init_styles",
+      "quotation_templates_nexa_template_py_path",
+      "quotation_templates_nexa_template_rationale_1071",
+      "quotation_templates_nexa_template_rationale_1096",
+      "quotation_templates_nexa_template_rationale_1171",
+      "quotation_templates_nexa_template_rationale_1218",
+      "quotation_templates_nexa_template_rationale_45",
+      "quotation_templates_nexa_template_rationale_83"
+    ],
+    "6": [
+      "quotation_templates_vyavastha_template_date",
+      "quotation_templates_vyavastha_template_esc",
+      "quotation_templates_vyavastha_template_flt",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_build_story",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_build_story_add_section",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_build_story_add_section_parse_markdown",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_nexa_header_footer_callback",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_nexa_header_footer_callback_draw",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_nexa_header_footer_callback_draw_draw_icon_row",
+      "quotation_templates_vyavastha_template_generate_pdf_build_pdf_attempt_s",
+      "quotation_templates_vyavastha_template_get_canvas_class",
+      "quotation_templates_vyavastha_template_get_canvas_class_draw_bg",
+      "quotation_templates_vyavastha_template_get_canvas_class_draw_page_number",
+      "quotation_templates_vyavastha_template_get_canvas_class_init",
+      "quotation_templates_vyavastha_template_get_canvas_class_save",
+      "quotation_templates_vyavastha_template_get_canvas_class_showpage",
+      "quotation_templates_vyavastha_template_nl"
+    ],
+    "7": [
+      "proposal_engine_generate_proposal_pdf",
+      "proposal_engine_proposaldocumentengine",
+      "proposal_engine_proposaldocumentengine_build",
+      "proposal_engine_proposaldocumentengine_init",
+      "proposal_engine_proposaldocumentengine_resolve_output_path",
+      "proposal_engine_py_path",
+      "proposal_engine_rationale_782",
+      "proposal_engine_rationale_863",
+      "proposal_model_proposal",
+      "proposal_model_proposal_grand_total",
+      "proposal_model_proposal_round_off",
+      "proposal_model_proposal_rounded_grand_total",
+      "proposal_model_proposal_subtotal",
+      "proposal_model_proposal_total_tax",
+      "proposal_model_proposal_validity_statement",
+      "proposal_model_rationale_166",
+      "proposal_model_rationale_95"
+    ],
+    "8": [
+      "os",
+      "proposal_validation",
+      "proposal_validation_py_basemodel",
+      "proposal_validation_rationale_1",
+      "proposal_validation_rationale_43",
+      "proposal_validation_validate_proposal",
+      "proposal_validation_validationissue",
+      "proposal_validation_validationreport",
+      "proposal_validation_validationreport_has_blocking",
+      "pydantic"
+    ],
+    "9": [
+      "proposal_engine_proposaldocumentengine_build_canvas_maker",
+      "proposal_engine_proposalnumberedcanvas",
+      "proposal_engine_proposalnumberedcanvas_draw_decorations",
+      "proposal_engine_proposalnumberedcanvas_init",
+      "proposal_engine_proposalnumberedcanvas_save",
+      "proposal_engine_proposalnumberedcanvas_showpage",
+      "proposal_engine_rationale_43"
+    ],
+    "10": [
+      "quotation_templates_nexa_template_nexanumberedcanvas",
+      "quotation_templates_nexa_template_nexanumberedcanvas_draw_page_decorations",
+      "quotation_templates_nexa_template_nexanumberedcanvas_init",
+      "quotation_templates_nexa_template_nexanumberedcanvas_save",
+      "quotation_templates_nexa_template_nexanumberedcanvas_showpage",
+      "quotation_templates_nexa_template_rationale_278"
+    ],
+    "11": [
+      "quotation_templates_vedavakya_template_countingcanvas",
+      "quotation_templates_vedavakya_template_countingcanvas_draw_page_number",
+      "quotation_templates_vedavakya_template_countingcanvas_init",
+      "quotation_templates_vedavakya_template_countingcanvas_save",
+      "quotation_templates_vedavakya_template_countingcanvas_showpage"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11587301587301588,
+    "1": 0.15024630541871922,
+    "2": 0.17333333333333334,
+    "3": 0.20666666666666667,
+    "4": 0.11052631578947368,
+    "5": 0.1368421052631579,
+    "6": 0.1568627450980392,
+    "7": 0.16911764705882354,
+    "8": 0.26666666666666666,
+    "9": 0.3333333333333333,
+    "10": 0.4,
+    "11": 0.5
+  },
+  "gods": [
+    {
+      "id": "proposal_model_proposal",
+      "label": "Proposal",
+      "degree": 21
+    },
+    {
+      "id": "quotation_templates_nexa_template_nexasectionbuilder",
+      "label": "NexaSectionBuilder",
+      "degree": 15
+    },
+    {
+      "id": "proposal_engine_proposalbookletbuilder",
+      "label": "ProposalBookletBuilder",
+      "degree": 13
+    },
+    {
+      "id": "proposal_adapter_context_to_proposal",
+      "label": "context_to_proposal()",
+      "degree": 12
+    },
+    {
+      "id": "proposal_model_proposalitem",
+      "label": "ProposalItem",
+      "degree": 11
+    },
+    {
+      "id": "proposal_themes_proposaltheme",
+      "label": "ProposalTheme",
+      "degree": 11
+    },
+    {
+      "id": "proposal_engine_proposaldocumentengine",
+      "label": "ProposalDocumentEngine",
+      "degree": 9
+    },
+    {
+      "id": "quotation_templates_nexa_template_nexapalette",
+      "label": "NexaPalette",
+      "degree": 8
+    },
+    {
+      "id": "proposal_engine_proposalnumberedcanvas",
+      "label": "ProposalNumberedCanvas",
+      "degree": 8
+    },
+    {
+      "id": "proposal_engine_generate_proposal_pdf",
+      "label": "generate_proposal_pdf()",
+      "degree": 8
+    }
+  ],
+  "surprises": [
+    {
+      "source": "generate_proposal_from_context()",
+      "target": "context_to_proposal()",
+      "source_files": [
+        "Quotation_templates/__init__.py",
+        "proposal_adapter.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "generate_proposal_from_context()",
+      "target": "generate_proposal_pdf()",
+      "source_files": [
+        "Quotation_templates/__init__.py",
+        "proposal_engine.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "generate_pdf()",
+      "target": "get_template_engine()",
+      "source_files": [
+        "quotation_engine.py",
+        "Quotation_templates/__init__.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "ProposalNumberedCanvas",
+      "target": "ThemeColors",
+      "source_files": [
+        "proposal_engine.py",
+        "proposal_themes.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "ProposalBookletBuilder",
+      "target": "Proposal",
+      "source_files": [
+        "proposal_engine.py",
+        "proposal_model.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

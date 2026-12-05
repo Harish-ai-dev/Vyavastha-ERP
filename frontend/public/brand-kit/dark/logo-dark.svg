@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 160" fill="none">
+  <defs>
+    <linearGradient id="d-indigo" x1="40" y1="35" x2="90" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="40%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="d-coral" x1="140" y1="35" x2="90" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="45%" stop-color="#F43F5E" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+    <linearGradient id="d-cyan" x1="70" y1="55" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="d-mint" x1="60" y1="90" x2="120" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="50%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="d-erp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+    <filter id="d-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <g transform="translate(18, 14) scale(0.26)" filter="url(#d-shadow)">
+    <path d="M128 112 H192 L256 310 L216 348 L128 112 Z" fill="url(#d-indigo)" />
+    <path d="M384 112 H320 L256 310 L296 348 L384 112 Z" fill="url(#d-coral)" />
+    <path d="M256 168 L308 268 L256 352 L204 268 Z" fill="url(#d-cyan)" fill-opacity="0.95" />
+    <path d="M320 112 L356 112 L288 232 L272 202 Z" fill="#FBBF24" fill-opacity="0.88" />
+    <path d="M216 348 L256 310 L296 348 L256 424 Z" fill="url(#d-mint)" />
+    <path d="M128 112 L256 424 L384 112" stroke="white" stroke-width="2.8" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(176, 0)">
+    <text x="0" y="86" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.03em" fill="#FFFFFF">
+      Vyavastha
+    </text>
+    
+    <rect x="304" y="44" width="76" height="36" rx="9" fill="url(#d-erp)" fill-opacity="0.18" stroke="url(#d-erp)" stroke-width="1.5" />
+    <text x="342" y="69" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="17" font-weight="800" letter-spacing="0.08em" fill="url(#d-erp)" text-anchor="middle">
+      ERP
+    </text>
+
+    <text x="3" y="118" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="14" font-weight="600" letter-spacing="0.18em" fill="#94A3B8">
+      ENTERPRISE PLATFORM &bull; SYSTEM OF RECORD
+    </text>
+  </g>
+</svg>

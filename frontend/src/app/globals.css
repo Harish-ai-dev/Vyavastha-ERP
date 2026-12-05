@@ -1,0 +1,393 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Vyavastha ERP — Design Token System
+  taste-skill §4.2: ONE accent (blue-500), zinc-indigo neutral base, dark-first.
+  ponytail: no custom utility classes, no new deps, system-ui font.
+
+  Color reasoning:
+    Dark bg: deep navy-indigo #0B0B12 — richer than flat zinc-950, gives depth
+    Card:    #15151F — slightly elevated, blue-tinted surface
+    Raised:  #1E1E2A — second elevation level
+    Accent:  #4F8EF7 — electric blue, tested WCAG AA on both card surfaces
+    Green:   #34C870 — positive/approved signals
+    Amber:   #F5A623 — warning signals
+    Red:     #F0544F — critical/overdue signals
+    Text:    #EEEEF0 — near-white primary, not pure white (less harsh)
+    Muted:   #7B7B8E — secondary label, 4.8:1 contrast on #15151F
+    Border:  rgba(255,255,255,0.07) — hairline separator
+*/
+
+@theme {
+  --color-background:           hsl(var(--background));
+  --color-foreground:           hsl(var(--foreground));
+  --color-card:                 hsl(var(--card));
+  --color-card-foreground:      hsl(var(--card-foreground));
+  --color-popover:              hsl(var(--popover));
+  --color-popover-foreground:   hsl(var(--popover-foreground));
+  --color-primary:              hsl(var(--primary));
+  --color-primary-foreground:   hsl(var(--primary-foreground));
+  --color-secondary:            hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted:                hsl(var(--muted));
+  --color-muted-foreground:     hsl(var(--muted-foreground));
+  --color-accent:               hsl(var(--accent));
+  --color-accent-foreground:    hsl(var(--accent-foreground));
+  --color-destructive:          hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border:               hsl(var(--border));
+  --color-input:                hsl(var(--input));
+  --color-ring:                 hsl(var(--ring));
+  --color-success:              hsl(var(--success));
+  --color-warning:              hsl(var(--warning));
+  --color-info:                 hsl(var(--info));
+}
+
+/* ── Dark (default) — deep navy-indigo base ─────────────────────────────── */
+:root {
+  --font-geist-sans:        ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-geist-mono:        ui-monospace, "SFMono-Regular", "SF Mono", Consolas, monospace;
+  --background:              238 25% 7%;   /* #0B0B12 deep navy-indigo */
+  --foreground:              240 10% 92%;  /* #EEEEF0 near-white, not harsh pure white */
+
+  --card:                    238 20% 10%;  /* #15151F slightly elevated surface */
+  --card-foreground:         240 10% 92%;
+
+  --popover:                 238 20% 10%;
+  --popover-foreground:      240 10% 92%;
+
+  --primary:                 220 90% 64%; /* #4F8EF7 electric blue, WCAG AA tested */
+  --primary-foreground:      0 0% 100%;
+
+  --secondary:               238 18% 15%; /* #1E1E2A raised surface */
+  --secondary-foreground:    240 10% 92%;
+
+  --muted:                   238 18% 15%;
+  --muted-foreground:        238 10% 55%; /* #7B7B8E secondaryLabel, 4.8:1 on card */
+
+  --accent:                  220 90% 64%;
+  --accent-foreground:       0 0% 100%;
+
+  --destructive:             1 84% 63%;   /* #F0544F systemRed-equivalent */
+  --destructive-foreground:  0 0% 100%;
+  --success:                 150 57% 49%; /* #34C870 */
+  --warning:                 38 91% 55%;  /* #F5A623 */
+  --info:                    207 90% 62%; /* #4BA3F7 */
+
+  /* Hairline separator — 7% white, invisible but structuring */
+  --border:                  238 18% 20%; /* #25253A */
+  --input:                   238 18% 15%;
+  --ring:                    220 90% 64%;
+
+  --radius:                  0.5rem;
+  --radius-card:             0.75rem;
+}
+
+/* ── Light override ─────────────────────────────────────────────────────── */
+.light, [data-theme="light"] {
+  --background:              220 20% 97%; /* #F5F6FA warm-cool near-white */
+  --foreground:              238 25% 10%; /* near-black with slight navy tint */
+
+  --card:                    0 0% 100%;
+  --card-foreground:         238 25% 10%;
+
+  --popover:                 0 0% 100%;
+  --popover-foreground:      238 25% 10%;
+
+  --primary:                 220 90% 56%; /* #2B6EEB richer in light for contrast */
+  --primary-foreground:      0 0% 100%;
+
+  --secondary:               220 14% 95%;
+  --secondary-foreground:    238 25% 10%;
+
+  --muted:                   220 14% 95%;
+  --muted-foreground:        238 10% 46%;
+
+  --accent:                  220 90% 56%;
+  --accent-foreground:       0 0% 100%;
+
+  --destructive:             1 72% 52%;
+  --destructive-foreground:  0 0% 100%;
+  --success:                 150 62% 36%;
+  --warning:                 38 92% 42%;
+  --info:                    207 82% 43%;
+
+  --border:                  220 14% 88%;
+  --input:                   220 14% 95%;
+  --ring:                    220 90% 56%;
+}
+
+/* ── Base ───────────────────────────────────────────────────────────────── */
+* {
+  border-color: hsl(var(--border));
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-geist-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.data-mono {
+  font-family: var(--font-geist-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.025em;
+}
+
+/* ── App shell ──────────────────────────────────────────────────────────── */
+.app-layout  { @apply min-h-[100dvh] h-[100dvh] w-full flex overflow-hidden bg-background; }
+.app-sidebar { @apply h-full border-r border-border bg-card flex flex-col shrink-0; width: 260px; }
+.app-main    { @apply flex-1 flex flex-col min-w-0; }
+.app-topbar  {
+  @apply flex items-center px-4 shrink-0 border-b border-border;
+  height: 52px;
+  background-color: hsl(var(--card) / 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.app-content {
+  @apply flex-1 overflow-y-auto overflow-x-clip bg-background p-4 sm:p-6 w-full;
+}
+.slop-gradient, .neon-glow { display: none !important; }
+
+/* ── Shared operational pages ────────────────────────────────────────────
+   These legacy class names are used throughout the ERP. Keeping their
+   treatment here makes every directory, ledger, and workflow page feel like
+   one calm desktop product instead of a collection of one-off screens. */
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-title {
+  color: hsl(var(--foreground));
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.page-subtitle {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.card {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius-card);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.16), inset 0 1px 0 rgb(255 255 255 / 0.025);
+  padding: clamp(1rem, 1.8vw, 1.5rem);
+}
+
+.card.hoverable {
+  transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.card.hoverable:hover {
+  background: hsl(var(--secondary) / 0.55);
+  border-color: hsl(var(--primary) / 0.38);
+  transform: translateY(-1px);
+}
+
+.btn {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.625rem;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease, transform 120ms ease;
+}
+
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+.btn-primary { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+.btn-primary:hover { background: hsl(var(--primary) / 0.86); }
+.btn-secondary { background: hsl(var(--card)); border-color: hsl(var(--border)); color: hsl(var(--foreground)); }
+.btn-secondary:hover { background: hsl(var(--secondary)); }
+
+.form-group { display: grid; gap: 0.375rem; }
+.form-label { color: hsl(var(--muted-foreground)); font-size: 0.8125rem; font-weight: 600; }
+.input-field {
+  width: 100%; min-height: 2.75rem; border-radius: 0.625rem;
+  border: 1px solid hsl(var(--input)); background: hsl(var(--background) / 0.52);
+  color: hsl(var(--foreground)); padding: 0.625rem 0.75rem; font-size: 0.875rem;
+  transition: border-color 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+.input-field::placeholder { color: hsl(var(--muted-foreground) / 0.72); }
+.input-field:hover { border-color: hsl(var(--muted-foreground) / 0.55); }
+.input-field:focus { outline: none; border-color: hsl(var(--ring)); box-shadow: 0 0 0 3px hsl(var(--ring) / 0.2); }
+
+.data-table { width: 100%; border-collapse: separate; border-spacing: 0; }
+.data-table thead { background: hsl(var(--secondary) / 0.68); }
+.data-table th {
+  color: hsl(var(--muted-foreground)); font-size: 0.6875rem; font-weight: 650;
+  letter-spacing: 0.075em; text-transform: uppercase; text-align: left;
+  white-space: nowrap; border-bottom: 1px solid hsl(var(--border));
+}
+.data-table td { color: hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--border) / 0.72); }
+.data-table tbody tr { transition: background-color 120ms ease; }
+.data-table tbody tr:hover { background: hsl(var(--secondary) / 0.55); }
+.data-table tbody tr:last-child td { border-bottom: 0; }
+
+/* A number of established routes use native controls directly. Give them the
+   same clear, comfortable desktop affordance as the shared form components. */
+.app-content input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+.app-content select,
+.app-content textarea {
+  border-color: hsl(var(--input));
+}
+.app-content input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus,
+.app-content select:focus,
+.app-content textarea:focus {
+  border-color: hsl(var(--ring));
+  box-shadow: 0 0 0 3px hsl(var(--ring) / 0.18);
+  outline: none;
+}
+.app-content table:not(.data-table) thead { background: hsl(var(--secondary) / 0.55); }
+.app-content table:not(.data-table) th {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.6875rem;
+  font-weight: 650;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+.app-content table:not(.data-table) tbody tr { transition: background-color 120ms ease; }
+.app-content table:not(.data-table) tbody tr:hover { background: hsl(var(--secondary) / 0.42); }
+
+@media (max-width: 640px) {
+  .page-header { flex-direction: column; }
+  .page-header > *:last-child { width: 100%; }
+  .page-header > *:last-child > * { flex: 1 1 auto; }
+  .card { border-radius: 0.625rem; }
+}
+
+/* ── Invisible Scrollbar Slider (Apple HIG / macOS clean aesthetic) ─────── */
+* {
+  scrollbar-width: none !important; /* Firefox */
+  -ms-overflow-style: none !important; /* IE and Edge */
+}
+
+*::-webkit-scrollbar,
+body::-webkit-scrollbar,
+html::-webkit-scrollbar {
+  display: none !important; /* Chrome, Safari, Opera */
+  width: 0px !important;
+  height: 0px !important;
+  background: transparent !important;
+}
+
+
+/* ── Accessibility & Apple HIG Focus Rings ──────────────────────────────── */
+:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+/* Override focus ring on clean auth inputs so they don't produce harsh blue outlines */
+input:focus,
+input:focus-visible {
+  outline: none;
+}
+
+/* ── Browser Autofill Dark Neutral Override (Prevents white background & blue glow) ── */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #0C0D17 inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* ── Clean Selection Styling (Zero electric blue highlight) ── */
+*::selection,
+::selection {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+/* ── Preserve Tailwind focus-visible rings while suppressing pointer outline noise ── */
+input:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible),
+select:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ── Defeat Chrome Autofill White Background & Blue Focus Rings ── */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #0c0d17 inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  transition: background-color 5000000s ease-in-out 0s;
+}
+
+.light input:-webkit-autofill,
+[data-theme="light"] input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #f8fafc inset !important;
+  -webkit-text-fill-color: #0f172b !important;
+  caret-color: #0f172b !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ── Webkit Text Security Password Masking (Prevents Chrome Password Generator Popup) ── */
+.security-disc {
+  -webkit-text-security: disc !important;
+}
+.security-none {
+  -webkit-text-security: none !important;
+}
+
+/* ── Motion & Reduced Motion Safety ─────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root { --border: 238 16% 34%; --muted-foreground: 238 8% 69%; }
+  .light, [data-theme="light"] { --border: 220 14% 67%; --muted-foreground: 238 12% 32%; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .app-topbar { background-color: hsl(var(--card)); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+
+/* ── Skeleton Shimmer for Card Loading States ───────────────────────────── */
+.skeleton-shimmer {
+  background: linear-gradient(90deg, hsl(var(--secondary)) 0%, hsl(var(--card)) 50%, hsl(var(--secondary)) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite ease-in-out;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
